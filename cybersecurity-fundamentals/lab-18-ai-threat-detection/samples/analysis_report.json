@@ -1,0 +1,69 @@
+{
+  "summary": {
+    "total_entries": 1050,
+    "warning_entries": 50,
+    "unique_users": 20,
+    "unique_ips": 246,
+    "start": "2026-11-24 07:02:46",
+    "end": "2026-12-01 04:59:09",
+    "skipped_lines": 0
+  },
+  "failed_logins": {
+    "threshold": 5,
+    "users": {
+      "admin": 12,
+      "root": 7
+    }
+  },
+  "ip_anomalies": {
+    "stats": {
+      "mean": 4.27,
+      "std": 2.09,
+      "threshold": 8.44
+    },
+    "ips": {
+      "10.0.0.66": 15,
+      "192.168.1.39": 11,
+      "203.0.113.45": 10,
+      "192.168.1.105": 9
+    }
+  },
+  "after_hours_users": [
+    {
+      "user": "admin",
+      "after_hours": 13,
+      "total": 14,
+      "share": 0.93
+    },
+    {
+      "user": "root",
+      "after_hours": 12,
+      "total": 16,
+      "share": 0.75
+    },
+    {
+      "user": "guest",
+      "after_hours": 8,
+      "total": 9,
+      "share": 0.89
+    },
+    {
+      "user": "test",
+      "after_hours": 4,
+      "total": 5,
+      "share": 0.8
+    }
+  ],
+  "keyword_matches": {
+    "total": 22,
+    "warning_level": 16,
+    "info_level": 6,
+    "by_keyword": {
+      "malware": 7,
+      "unauthorized": 7,
+      "scanning": 4,
+      "escalation": 2,
+      "injection": 2
+    }
+  }
+}

@@ -1,0 +1,1050 @@
+2026-11-24 07:02:46 | INFO | 192.168.1.49 | danish | Print job submitted
+2026-11-24 07:39:06 | INFO | 192.168.1.192 | imran | Calendar event created
+2026-11-24 08:24:40 | INFO | 192.168.1.215 | nadia | Password changed successfully
+2026-11-24 08:29:44 | INFO | 192.168.1.227 | laila | Password changed successfully
+2026-11-24 09:00:05 | INFO | 192.168.1.33 | maria | Session timeout - user logged out
+2026-11-24 09:00:35 | INFO | 192.168.1.132 | bilal | Database query executed
+2026-11-24 09:07:31 | INFO | 192.168.1.65 | alice | Report generated
+2026-11-24 09:16:01 | INFO | 192.168.1.216 | george | Email sent
+2026-11-24 09:17:31 | INFO | 192.168.1.90 | george | Software update installed
+2026-11-24 09:20:19 | INFO | 192.168.1.136 | bilal | Report generated
+2026-11-24 09:21:08 | INFO | 192.168.1.130 | danish | Session timeout - user logged out
+2026-11-24 09:26:31 | INFO | 192.168.1.249 | george | Document uploaded to share
+2026-11-24 09:28:37 | INFO | 192.168.1.199 | george | File access granted
+2026-11-24 09:28:45 | INFO | 192.168.1.67 | maria | File access granted
+2026-11-24 09:34:58 | INFO | 192.168.1.15 | julia | Email sent
+2026-11-24 09:35:12 | INFO | 192.168.1.241 | kamran | Database query executed
+2026-11-24 09:42:31 | INFO | 192.168.1.90 | julia | Session timeout - user logged out
+2026-11-24 09:43:06 | INFO | 192.168.1.164 | nadia | Password changed successfully
+2026-11-24 09:54:06 | INFO | 192.168.1.192 | kamran | Session timeout - user logged out
+2026-11-24 09:55:09 | INFO | 192.168.1.83 | nadia | Software update installed
+2026-11-24 10:02:33 | INFO | 192.168.1.236 | imran | Calendar event created
+2026-11-24 10:07:15 | INFO | 192.168.1.196 | george | Print job submitted
+2026-11-24 10:11:26 | INFO | 192.168.1.77 | chen | Calendar event created
+2026-11-24 10:12:15 | INFO | 192.168.1.54 | julia | Calendar event created
+2026-11-24 10:24:05 | INFO | 192.168.1.248 | laila | VPN session established
+2026-11-24 10:24:53 | INFO | 192.168.1.82 | julia | Report generated
+2026-11-24 10:33:27 | INFO | 192.168.1.196 | danish | Document uploaded to share
+2026-11-24 10:35:24 | INFO | 192.168.1.20 | nadia | Session timeout - user logged out
+2026-11-24 10:46:33 | INFO | 192.168.1.108 | imran | Session timeout - user logged out
+2026-11-24 10:46:59 | INFO | 192.168.1.40 | omar | Database query executed
+2026-11-24 10:47:45 | INFO | 192.168.1.161 | george | VPN session established
+2026-11-24 10:50:58 | INFO | 192.168.1.49 | imran | Software update installed
+2026-11-24 10:54:21 | INFO | 192.168.1.208 | chen | Software update installed
+2026-11-24 10:58:39 | INFO | 192.168.1.123 | danish | VPN session established
+2026-11-24 10:59:29 | INFO | 192.168.1.144 | hina | User login successful
+2026-11-24 10:59:30 | INFO | 192.168.1.215 | laila | File access granted
+2026-11-24 11:00:26 | INFO | 192.168.1.18 | erin | Report generated
+2026-11-24 11:00:50 | INFO | 192.168.1.47 | alice | Backup job completed
+2026-11-24 11:06:49 | INFO | 192.168.1.199 | laila | Document uploaded to share
+2026-11-24 11:08:12 | INFO | 192.168.1.185 | omar | Calendar event created
+2026-11-24 11:09:24 | INFO | 192.168.1.217 | laila | Database query executed
+2026-11-24 11:14:40 | INFO | 192.168.1.170 | hina | Backup job completed
+2026-11-24 11:15:53 | INFO | 192.168.1.187 | omar | Database query executed
+2026-11-24 11:17:15 | INFO | 192.168.1.168 | nadia | Database query executed
+2026-11-24 11:17:34 | INFO | 192.168.1.28 | julia | Document uploaded to share
+2026-11-24 11:22:09 | INFO | 192.168.1.124 | danish | Backup job completed
+2026-11-24 11:24:26 | INFO | 192.168.1.103 | maria | Backup job completed
+2026-11-24 11:28:58 | INFO | 192.168.1.241 | imran | VPN session established
+2026-11-24 11:33:07 | INFO | 192.168.1.149 | julia | API request processed
+2026-11-24 11:41:47 | INFO | 192.168.1.102 | chen | Database query executed
+2026-11-24 11:47:59 | INFO | 192.168.1.201 | nadia | Print job submitted
+2026-11-24 11:49:20 | INFO | 192.168.1.111 | nadia | Document uploaded to share
+2026-11-24 11:50:22 | INFO | 192.168.1.183 | omar | Print job submitted
+2026-11-24 11:51:02 | INFO | 192.168.1.71 | erin | User logout
+2026-11-24 11:52:19 | INFO | 192.168.1.200 | imran | User logout
+2026-11-24 11:54:29 | INFO | 192.168.1.172 | omar | File access granted
+2026-11-24 11:57:22 | INFO | 192.168.1.215 | julia | File access granted
+2026-11-24 12:01:09 | INFO | 192.168.1.32 | bilal | User login successful
+2026-11-24 12:08:43 | INFO | 192.168.1.86 | kamran | Print job submitted
+2026-11-24 12:09:11 | INFO | 192.168.1.224 | laila | Calendar event created
+2026-11-24 12:21:48 | INFO | 192.168.1.50 | hina | Report generated
+2026-11-24 12:24:42 | INFO | 192.168.1.47 | danish | Password changed successfully
+2026-11-24 12:25:03 | INFO | 192.168.1.197 | bilal | File access granted
+2026-11-24 12:25:59 | INFO | 192.168.1.131 | alice | Document uploaded to share
+2026-11-24 12:29:47 | INFO | 192.168.1.167 | george | Session timeout - user logged out
+2026-11-24 12:37:00 | INFO | 192.168.1.93 | nadia | Document uploaded to share
+2026-11-24 12:51:19 | INFO | 192.168.1.80 | alice | Session timeout - user logged out
+2026-11-24 12:56:51 | INFO | 192.168.1.119 | george | Calendar event created
+2026-11-24 12:57:19 | INFO | 192.168.1.196 | maria | Email sent
+2026-11-24 13:00:44 | INFO | 192.168.1.158 | fatima | User login successful
+2026-11-24 13:00:51 | INFO | 192.168.1.117 | chen | Email sent
+2026-11-24 13:03:48 | INFO | 192.168.1.182 | laila | Print job submitted
+2026-11-24 13:06:48 | INFO | 192.168.1.24 | fatima | User login successful
+2026-11-24 13:10:22 | INFO | 192.168.1.180 | laila | Calendar event created
+2026-11-24 13:14:31 | INFO | 192.168.1.114 | bilal | Email sent
+2026-11-24 13:17:29 | INFO | 192.168.1.168 | omar | User login successful
+2026-11-24 13:18:18 | INFO | 192.168.1.243 | maria | Backup job completed
+2026-11-24 13:19:29 | INFO | 192.168.1.227 | maria | Print job submitted
+2026-11-24 13:30:16 | INFO | 192.168.1.235 | nadia | Print job submitted
+2026-11-24 13:34:37 | INFO | 192.168.1.228 | imran | API request processed
+2026-11-24 13:35:59 | INFO | 192.168.1.164 | alice | Scheduled malware scan completed - no threats found
+2026-11-24 13:38:53 | INFO | 192.168.1.142 | imran | Backup job completed
+2026-11-24 13:38:57 | INFO | 192.168.1.24 | hina | Email sent
+2026-11-24 13:41:45 | INFO | 192.168.1.41 | erin | Session timeout - user logged out
+2026-11-24 13:42:15 | INFO | 192.168.1.156 | kamran | Software update installed
+2026-11-24 13:53:24 | INFO | 192.168.1.145 | chen | Password changed successfully
+2026-11-24 13:53:34 | INFO | 192.168.1.109 | hina | File access granted
+2026-11-24 13:55:02 | INFO | 192.168.1.82 | alice | Backup job completed
+2026-11-24 13:55:13 | INFO | 192.168.1.13 | bilal | Session timeout - user logged out
+2026-11-24 13:56:39 | INFO | 192.168.1.239 | george | Password changed successfully
+2026-11-24 14:02:40 | INFO | 192.168.1.162 | julia | User logout
+2026-11-24 14:07:59 | INFO | 192.168.1.155 | nadia | Database query executed
+2026-11-24 14:12:31 | INFO | 192.168.1.64 | nadia | Software update installed
+2026-11-24 14:18:07 | INFO | 192.168.1.47 | george | Document uploaded to share
+2026-11-24 14:18:45 | INFO | 192.168.1.143 | fatima | Print job submitted
+2026-11-24 14:20:22 | INFO | 192.168.1.244 | chen | Backup job completed
+2026-11-24 14:20:29 | INFO | 192.168.1.72 | alice | Database query executed
+2026-11-24 14:21:36 | INFO | 192.168.1.144 | bilal | Password changed successfully
+2026-11-24 14:27:58 | INFO | 192.168.1.235 | fatima | Print job submitted
+2026-11-24 14:28:13 | INFO | 192.168.1.194 | julia | Print job submitted
+2026-11-24 14:32:30 | INFO | 192.168.1.89 | kamran | User login successful
+2026-11-24 14:32:35 | INFO | 192.168.1.209 | erin | Database query executed
+2026-11-24 14:35:23 | INFO | 192.168.1.216 | chen | Database query executed
+2026-11-24 14:36:13 | INFO | 192.168.1.250 | erin | Password changed successfully
+2026-11-24 14:40:57 | INFO | 192.168.1.159 | imran | Calendar event created
+2026-11-24 14:43:56 | INFO | 192.168.1.59 | laila | Print job submitted
+2026-11-24 14:46:49 | INFO | 192.168.1.80 | chen | Document uploaded to share
+2026-11-24 14:50:18 | INFO | 192.168.1.168 | bilal | Backup job completed
+2026-11-24 15:01:30 | INFO | 192.168.1.134 | julia | Password changed successfully
+2026-11-24 15:04:08 | INFO | 192.168.1.167 | omar | API request processed
+2026-11-24 15:05:22 | INFO | 192.168.1.48 | bilal | VPN session established
+2026-11-24 15:05:55 | INFO | 192.168.1.196 | omar | Calendar event created
+2026-11-24 15:08:09 | INFO | 192.168.1.39 | danish | Backup job completed
+2026-11-24 15:08:45 | INFO | 192.168.1.70 | george | Session timeout - user logged out
+2026-11-24 15:10:51 | INFO | 192.168.1.104 | fatima | VPN session established
+2026-11-24 15:14:53 | INFO | 192.168.1.48 | chen | User login successful
+2026-11-24 15:17:23 | INFO | 192.168.1.48 | imran | API request processed
+2026-11-24 15:18:42 | INFO | 192.168.1.140 | george | File access granted
+2026-11-24 15:20:52 | INFO | 192.168.1.173 | nadia | File access granted
+2026-11-24 15:27:35 | INFO | 192.168.1.49 | alice | API request processed
+2026-11-24 15:30:00 | INFO | 192.168.1.98 | omar | User logout
+2026-11-24 15:31:46 | INFO | 192.168.1.35 | kamran | VPN session established
+2026-11-24 15:38:45 | INFO | 192.168.1.99 | erin | File access granted
+2026-11-24 15:40:05 | INFO | 192.168.1.52 | omar | Password changed successfully
+2026-11-24 15:44:11 | INFO | 192.168.1.205 | danish | User logout
+2026-11-24 15:46:38 | INFO | 192.168.1.105 | maria | Backup job completed
+2026-11-24 15:49:04 | INFO | 192.168.1.23 | fatima | Document uploaded to share
+2026-11-24 15:52:01 | INFO | 192.168.1.22 | kamran | Print job submitted
+2026-11-24 15:54:04 | INFO | 192.168.1.21 | alice | API request processed
+2026-11-24 16:09:49 | INFO | 192.168.1.194 | alice | User logout
+2026-11-24 16:10:35 | INFO | 192.168.1.160 | fatima | Database query executed
+2026-11-24 16:10:45 | INFO | 192.168.1.157 | kamran | Session timeout - user logged out
+2026-11-24 16:17:40 | INFO | 192.168.1.180 | imran | VPN session established
+2026-11-24 16:18:11 | INFO | 192.168.1.163 | george | Software update installed
+2026-11-24 16:22:28 | INFO | 192.168.1.39 | alice | Backup job completed
+2026-11-24 16:26:15 | INFO | 192.168.1.230 | george | User logout
+2026-11-24 16:36:57 | INFO | 192.168.1.14 | bilal | VPN session established
+2026-11-24 16:39:31 | INFO | 192.168.1.39 | hina | API request processed
+2026-11-24 16:40:08 | INFO | 192.168.1.69 | bilal | Calendar event created
+2026-11-24 16:41:45 | INFO | 192.168.1.115 | laila | Document uploaded to share
+2026-11-24 16:41:46 | INFO | 192.168.1.180 | fatima | Email sent
+2026-11-24 16:50:24 | INFO | 192.168.1.150 | bilal | Session timeout - user logged out
+2026-11-24 16:51:06 | INFO | 192.168.1.145 | kamran | VPN session established
+2026-11-24 16:53:12 | INFO | 192.168.1.107 | erin | User logout
+2026-11-24 16:58:37 | INFO | 192.168.1.168 | chen | Software update installed
+2026-11-24 16:59:53 | INFO | 192.168.1.216 | erin | Session timeout - user logged out
+2026-11-24 17:04:51 | INFO | 192.168.1.113 | george | User logout
+2026-11-24 19:38:05 | INFO | 192.168.1.20 | julia | Print job submitted
+2026-11-25 02:26:19 | WARNING | 10.0.0.13 | guest | Privilege escalation attempt
+2026-11-25 02:44:44 | WARNING | 10.0.0.50 | guest | Large data transfer to external host
+2026-11-25 03:09:49 | WARNING | 10.0.0.99 | nadia | Account lockout triggered
+2026-11-25 03:35:20 | WARNING | 203.0.113.45 | test | Malware signature detected
+2026-11-25 03:58:12 | INFO | 192.168.1.189 | nadia | File access granted
+2026-11-25 07:06:41 | INFO | 192.168.1.86 | erin | Calendar event created
+2026-11-25 07:40:45 | INFO | 192.168.1.86 | maria | Database query executed
+2026-11-25 08:50:43 | INFO | 192.168.1.224 | fatima | API request processed
+2026-11-25 08:54:10 | INFO | 192.168.1.211 | hina | Password changed successfully
+2026-11-25 09:20:13 | INFO | 192.168.1.138 | julia | File access granted
+2026-11-25 09:27:36 | INFO | 192.168.1.102 | laila | API request processed
+2026-11-25 09:32:01 | INFO | 192.168.1.107 | alice | File access granted
+2026-11-25 09:44:44 | INFO | 192.168.1.226 | bilal | VPN session established
+2026-11-25 09:46:16 | INFO | 192.168.1.153 | george | Report generated
+2026-11-25 09:50:05 | INFO | 192.168.1.66 | nadia | API request processed
+2026-11-25 09:55:58 | INFO | 192.168.1.183 | laila | User login failed - mistyped password
+2026-11-25 10:02:28 | INFO | 192.168.1.65 | hina | Print job submitted
+2026-11-25 10:08:54 | INFO | 192.168.1.118 | bilal | User login successful
+2026-11-25 10:09:42 | INFO | 192.168.1.146 | alice | Print job submitted
+2026-11-25 10:11:39 | INFO | 192.168.1.197 | alice | Database query executed
+2026-11-25 10:18:27 | INFO | 192.168.1.230 | laila | Email sent
+2026-11-25 10:24:43 | INFO | 192.168.1.58 | omar | Report generated
+2026-11-25 10:25:29 | INFO | 192.168.1.114 | hina | User login successful
+2026-11-25 10:28:13 | INFO | 192.168.1.209 | omar | Document uploaded to share
+2026-11-25 10:29:28 | INFO | 192.168.1.98 | imran | VPN session established
+2026-11-25 10:31:51 | INFO | 192.168.1.127 | julia | Software update installed
+2026-11-25 10:32:36 | INFO | 192.168.1.107 | chen | Calendar event created
+2026-11-25 10:34:50 | INFO | 192.168.1.218 | chen | Backup job completed
+2026-11-25 10:42:17 | INFO | 192.168.1.181 | bilal | Calendar event created
+2026-11-25 10:42:48 | INFO | 192.168.1.217 | omar | Session timeout - user logged out
+2026-11-25 10:51:11 | INFO | 192.168.1.172 | nadia | Calendar event created
+2026-11-25 11:02:41 | INFO | 192.168.1.60 | chen | Software update installed
+2026-11-25 11:07:33 | INFO | 192.168.1.208 | george | Session timeout - user logged out
+2026-11-25 11:12:16 | INFO | 192.168.1.156 | laila | User login successful
+2026-11-25 11:17:51 | INFO | 192.168.1.100 | erin | Session timeout - user logged out
+2026-11-25 11:25:04 | INFO | 192.168.1.46 | bilal | Session timeout - user logged out
+2026-11-25 11:26:35 | INFO | 192.168.1.47 | bilal | VPN session established
+2026-11-25 11:27:25 | INFO | 192.168.1.173 | laila | API request processed
+2026-11-25 11:29:03 | INFO | 192.168.1.134 | alice | Password changed successfully
+2026-11-25 11:32:07 | INFO | 192.168.1.73 | nadia | VPN session established
+2026-11-25 11:34:29 | INFO | 192.168.1.114 | maria | Password changed successfully
+2026-11-25 11:37:36 | INFO | 192.168.1.108 | imran | User logout
+2026-11-25 11:37:58 | INFO | 192.168.1.218 | omar | Database query executed
+2026-11-25 11:38:04 | INFO | 192.168.1.40 | alice | Email sent
+2026-11-25 11:38:41 | INFO | 192.168.1.98 | omar | Calendar event created
+2026-11-25 11:41:24 | INFO | 192.168.1.23 | maria | Calendar event created
+2026-11-25 11:41:32 | INFO | 192.168.1.211 | bilal | Session timeout - user logged out
+2026-11-25 11:55:25 | INFO | 192.168.1.30 | fatima | User logout
+2026-11-25 11:59:01 | INFO | 192.168.1.33 | laila | File access granted
+2026-11-25 12:04:06 | INFO | 192.168.1.85 | julia | Software update installed
+2026-11-25 12:11:59 | INFO | 192.168.1.20 | laila | VPN session established
+2026-11-25 12:18:46 | INFO | 192.168.1.245 | chen | Password changed successfully
+2026-11-25 12:19:08 | INFO | 192.168.1.248 | maria | API request processed
+2026-11-25 12:20:03 | INFO | 192.168.1.108 | julia | Email sent
+2026-11-25 12:25:01 | INFO | 192.168.1.57 | kamran | Password changed successfully
+2026-11-25 12:27:44 | INFO | 192.168.1.242 | hina | VPN session established
+2026-11-25 12:29:28 | INFO | 192.168.1.124 | maria | Database query executed
+2026-11-25 12:36:04 | INFO | 192.168.1.244 | kamran | API request processed
+2026-11-25 12:49:58 | INFO | 192.168.1.133 | maria | Report generated
+2026-11-25 13:03:34 | INFO | 192.168.1.48 | alice | API request processed
+2026-11-25 13:07:45 | INFO | 192.168.1.50 | fatima | Email sent
+2026-11-25 13:11:23 | INFO | 192.168.1.88 | nadia | Email sent
+2026-11-25 13:16:17 | INFO | 192.168.1.136 | nadia | Session timeout - user logged out
+2026-11-25 13:19:34 | INFO | 192.168.1.52 | erin | Document uploaded to share
+2026-11-25 13:26:41 | INFO | 192.168.1.244 | omar | File access granted
+2026-11-25 13:26:57 | INFO | 192.168.1.240 | imran | User logout
+2026-11-25 13:27:24 | INFO | 192.168.1.45 | chen | Report generated
+2026-11-25 13:28:30 | INFO | 192.168.1.71 | fatima | Email sent
+2026-11-25 13:37:20 | INFO | 192.168.1.227 | chen | User logout
+2026-11-25 13:37:50 | INFO | 192.168.1.41 | danish | Database query executed
+2026-11-25 13:41:32 | INFO | 192.168.1.93 | omar | File access granted
+2026-11-25 13:43:41 | INFO | 192.168.1.123 | alice | Calendar event created
+2026-11-25 13:44:10 | INFO | 192.168.1.39 | kamran | VPN session established
+2026-11-25 13:46:19 | INFO | 192.168.1.155 | alice | API request processed
+2026-11-25 13:58:11 | INFO | 192.168.1.218 | kamran | Email sent
+2026-11-25 14:06:19 | INFO | 192.168.1.179 | hina | Email sent
+2026-11-25 14:10:58 | INFO | 192.168.1.242 | hina | API request processed
+2026-11-25 14:11:20 | INFO | 192.168.1.146 | erin | Email sent
+2026-11-25 14:17:06 | INFO | 192.168.1.53 | kamran | File access granted
+2026-11-25 14:18:28 | INFO | 192.168.1.69 | hina | File access granted
+2026-11-25 14:20:17 | INFO | 192.168.1.153 | fatima | Document uploaded to share
+2026-11-25 14:21:05 | INFO | 192.168.1.204 | bilal | Print job submitted
+2026-11-25 14:25:58 | INFO | 192.168.1.208 | omar | User login successful
+2026-11-25 14:30:48 | INFO | 192.168.1.116 | laila | Email sent
+2026-11-25 14:59:53 | INFO | 192.168.1.100 | george | Password changed successfully
+2026-11-25 15:04:31 | INFO | 192.168.1.31 | kamran | User logout
+2026-11-25 15:09:48 | INFO | 192.168.1.27 | imran | File access granted
+2026-11-25 15:10:06 | INFO | 192.168.1.78 | kamran | Database query executed
+2026-11-25 15:13:55 | INFO | 192.168.1.188 | hina | VPN session established
+2026-11-25 15:14:30 | INFO | 192.168.1.12 | erin | Calendar event created
+2026-11-25 15:18:50 | INFO | 192.168.1.83 | kamran | VPN session established
+2026-11-25 15:23:17 | INFO | 192.168.1.184 | kamran | API request processed
+2026-11-25 15:23:47 | INFO | 192.168.1.199 | maria | API request processed
+2026-11-25 15:24:21 | INFO | 192.168.1.111 | omar | Database query executed
+2026-11-25 15:28:30 | INFO | 192.168.1.222 | danish | Email sent
+2026-11-25 15:29:35 | INFO | 192.168.1.185 | imran | Database query executed
+2026-11-25 15:30:51 | INFO | 192.168.1.209 | bilal | File access granted
+2026-11-25 15:33:15 | INFO | 192.168.1.135 | imran | Password changed successfully
+2026-11-25 15:35:02 | INFO | 192.168.1.235 | julia | API request processed
+2026-11-25 15:46:10 | INFO | 192.168.1.208 | nadia | VPN session established
+2026-11-25 15:51:59 | INFO | 192.168.1.208 | alice | Session timeout - user logged out
+2026-11-25 15:58:25 | INFO | 192.168.1.59 | danish | VPN session established
+2026-11-25 16:00:36 | INFO | 192.168.1.37 | chen | Print job submitted
+2026-11-25 16:03:32 | INFO | 192.168.1.107 | hina | Report generated
+2026-11-25 16:06:39 | INFO | 192.168.1.20 | maria | Calendar event created
+2026-11-25 16:09:32 | INFO | 192.168.1.234 | fatima | Document uploaded to share
+2026-11-25 16:10:15 | INFO | 192.168.1.170 | julia | Software update installed
+2026-11-25 16:17:35 | INFO | 192.168.1.45 | nadia | Print job submitted
+2026-11-25 16:19:04 | INFO | 192.168.1.142 | hina | VPN session established
+2026-11-25 16:20:17 | INFO | 192.168.1.188 | fatima | Backup job completed
+2026-11-25 16:21:36 | INFO | 192.168.1.130 | omar | Software update installed
+2026-11-25 16:29:44 | INFO | 192.168.1.139 | george | VPN session established
+2026-11-25 16:29:59 | INFO | 192.168.1.199 | hina | Password changed successfully
+2026-11-25 16:34:53 | INFO | 192.168.1.224 | alice | Database query executed
+2026-11-25 16:38:11 | INFO | 192.168.1.117 | fatima | Print job submitted
+2026-11-25 16:53:46 | INFO | 192.168.1.107 | imran | Calendar event created
+2026-11-25 16:55:35 | INFO | 192.168.1.168 | kamran | Password changed successfully
+2026-11-25 16:57:01 | INFO | 192.168.1.197 | omar | Report generated
+2026-11-25 16:59:30 | INFO | 192.168.1.30 | bilal | Print job submitted
+2026-11-25 17:32:02 | INFO | 192.168.1.203 | hina | Backup job completed
+2026-11-25 17:56:02 | INFO | 192.168.1.222 | maria | User logout
+2026-11-25 18:19:02 | INFO | 192.168.1.19 | alice | API request processed
+2026-11-25 18:27:38 | INFO | 192.168.1.244 | maria | Password changed successfully
+2026-11-25 18:29:24 | INFO | 192.168.1.157 | laila | API request processed
+2026-11-25 19:30:58 | INFO | 192.168.1.243 | laila | Software update installed
+2026-11-26 00:03:20 | INFO | 192.168.1.185 | nadia | Report generated
+2026-11-26 01:45:21 | WARNING | 203.0.113.45 | root | Multiple failed login attempts
+2026-11-26 01:49:45 | WARNING | 203.0.113.45 | root | Multiple failed login attempts
+2026-11-26 01:50:59 | WARNING | 203.0.113.45 | root | Multiple failed login attempts
+2026-11-26 01:52:23 | WARNING | 203.0.113.45 | root | Multiple failed login attempts
+2026-11-26 01:53:59 | WARNING | 203.0.113.45 | root | Multiple failed login attempts
+2026-11-26 01:55:54 | WARNING | 203.0.113.45 | root | Multiple failed login attempts
+2026-11-26 01:58:05 | WARNING | 203.0.113.45 | root | Multiple failed login attempts
+2026-11-26 07:19:05 | INFO | 192.168.1.80 | kamran | Database query executed
+2026-11-26 07:35:39 | INFO | 192.168.1.158 | erin | File access granted
+2026-11-26 08:38:41 | INFO | 192.168.1.12 | erin | Print job submitted
+2026-11-26 09:06:45 | INFO | 192.168.1.232 | kamran | Backup job completed
+2026-11-26 09:14:07 | INFO | 192.168.1.68 | kamran | User logout
+2026-11-26 09:28:35 | INFO | 192.168.1.171 | kamran | Software update installed
+2026-11-26 09:37:17 | INFO | 192.168.1.123 | kamran | VPN session established
+2026-11-26 09:44:00 | INFO | 192.168.1.48 | danish | File access granted
+2026-11-26 09:47:51 | INFO | 192.168.1.220 | kamran | Report generated
+2026-11-26 09:49:58 | INFO | 192.168.1.88 | hina | User login successful
+2026-11-26 09:51:36 | INFO | 192.168.1.183 | george | Document uploaded to share
+2026-11-26 09:52:24 | INFO | 192.168.1.207 | imran | File access granted
+2026-11-26 09:55:49 | INFO | 192.168.1.32 | chen | File access granted
+2026-11-26 09:56:05 | INFO | 192.168.1.138 | julia | Password changed successfully
+2026-11-26 09:57:57 | INFO | 192.168.1.211 | kamran | Report generated
+2026-11-26 09:58:36 | INFO | 192.168.1.95 | erin | API request processed
+2026-11-26 09:59:33 | INFO | 192.168.1.138 | danish | VPN session established
+2026-11-26 09:59:51 | INFO | 192.168.1.159 | erin | Password changed successfully
+2026-11-26 10:03:18 | INFO | 192.168.1.113 | nadia | Software update installed
+2026-11-26 10:04:19 | INFO | 192.168.1.23 | nadia | VPN session established
+2026-11-26 10:09:52 | INFO | 192.168.1.76 | laila | Backup job completed
+2026-11-26 10:13:20 | WARNING | 10.0.0.66 | guest | Account lockout triggered
+2026-11-26 10:14:31 | INFO | 192.168.1.197 | george | File access granted
+2026-11-26 10:15:08 | INFO | 192.168.1.83 | omar | User login successful
+2026-11-26 10:19:01 | INFO | 192.168.1.148 | erin | File access granted
+2026-11-26 10:21:39 | INFO | 192.168.1.250 | laila | Document uploaded to share
+2026-11-26 10:27:01 | INFO | 192.168.1.141 | hina | VPN session established
+2026-11-26 10:52:58 | INFO | 192.168.1.133 | fatima | Document uploaded to share
+2026-11-26 10:56:31 | INFO | 192.168.1.94 | fatima | Calendar event created
+2026-11-26 10:59:10 | INFO | 192.168.1.87 | kamran | VPN session established
+2026-11-26 11:00:36 | INFO | 192.168.1.44 | hina | Database query executed
+2026-11-26 11:01:37 | INFO | 192.168.1.174 | george | Document uploaded to share
+2026-11-26 11:07:07 | INFO | 192.168.1.35 | danish | File access granted
+2026-11-26 11:09:58 | INFO | 192.168.1.181 | hina | Report generated
+2026-11-26 11:10:13 | INFO | 192.168.1.173 | maria | Password changed successfully
+2026-11-26 11:12:28 | INFO | 192.168.1.104 | julia | VPN session established
+2026-11-26 11:17:08 | INFO | 192.168.1.242 | nadia | API request processed
+2026-11-26 11:23:36 | INFO | 192.168.1.157 | kamran | Backup job completed
+2026-11-26 11:24:50 | INFO | 192.168.1.73 | laila | Database query executed
+2026-11-26 11:27:57 | INFO | 192.168.1.74 | danish | Report generated
+2026-11-26 11:28:40 | INFO | 192.168.1.148 | hina | Document uploaded to share
+2026-11-26 11:29:16 | INFO | 192.168.1.125 | hina | Software update installed
+2026-11-26 11:29:19 | INFO | 192.168.1.223 | hina | Password changed successfully
+2026-11-26 11:33:44 | INFO | 192.168.1.247 | hina | Software update installed
+2026-11-26 11:34:41 | INFO | 192.168.1.183 | julia | Calendar event created
+2026-11-26 11:37:18 | INFO | 192.168.1.235 | laila | VPN session established
+2026-11-26 11:42:25 | INFO | 192.168.1.34 | alice | Database query executed
+2026-11-26 11:45:30 | INFO | 192.168.1.81 | nadia | Report generated
+2026-11-26 11:49:40 | INFO | 192.168.1.32 | imran | Email sent
+2026-11-26 11:54:08 | INFO | 192.168.1.66 | alice | Print job submitted
+2026-11-26 11:55:20 | INFO | 192.168.1.36 | nadia | Calendar event created
+2026-11-26 12:00:09 | INFO | 192.168.1.107 | julia | Database query executed
+2026-11-26 12:00:56 | INFO | 192.168.1.76 | julia | Email sent
+2026-11-26 12:08:18 | INFO | 192.168.1.197 | kamran | Database query executed
+2026-11-26 12:16:50 | INFO | 192.168.1.31 | fatima | Report generated
+2026-11-26 12:19:40 | INFO | 192.168.1.46 | danish | Software update installed
+2026-11-26 12:27:29 | INFO | 192.168.1.34 | fatima | Vulnerability scanning job finished by IT
+2026-11-26 12:32:59 | INFO | 192.168.1.238 | nadia | Session timeout - user logged out
+2026-11-26 12:36:14 | INFO | 192.168.1.219 | alice | Report generated
+2026-11-26 12:37:45 | INFO | 192.168.1.196 | bilal | Password changed successfully
+2026-11-26 12:38:16 | INFO | 192.168.1.225 | imran | Calendar event created
+2026-11-26 12:38:52 | INFO | 192.168.1.126 | erin | Password changed successfully
+2026-11-26 12:44:51 | INFO | 192.168.1.181 | nadia | Software update installed
+2026-11-26 12:46:05 | INFO | 192.168.1.160 | danish | Software update installed
+2026-11-26 12:47:36 | INFO | 192.168.1.175 | bilal | Print job submitted
+2026-11-26 12:54:11 | INFO | 192.168.1.155 | julia | Report generated
+2026-11-26 12:55:10 | INFO | 192.168.1.220 | nadia | Session timeout - user logged out
+2026-11-26 13:09:26 | INFO | 192.168.1.77 | hina | Report generated
+2026-11-26 13:10:03 | INFO | 192.168.1.54 | nadia | Print job submitted
+2026-11-26 13:10:37 | INFO | 192.168.1.75 | laila | Calendar event created
+2026-11-26 13:17:11 | INFO | 192.168.1.239 | kamran | VPN session established
+2026-11-26 13:22:27 | INFO | 192.168.1.105 | imran | Session timeout - user logged out
+2026-11-26 13:25:57 | WARNING | 10.0.0.13 | root | Port scanning activity detected
+2026-11-26 13:26:51 | INFO | 192.168.1.174 | laila | Backup job completed
+2026-11-26 13:37:03 | INFO | 192.168.1.140 | imran | Session timeout - user logged out
+2026-11-26 13:39:18 | INFO | 192.168.1.108 | omar | User logout
+2026-11-26 13:51:42 | INFO | 192.168.1.80 | alice | File access granted
+2026-11-26 13:57:09 | INFO | 192.168.1.57 | fatima | Password changed successfully
+2026-11-26 13:59:21 | INFO | 192.168.1.243 | danish | VPN session established
+2026-11-26 14:02:19 | INFO | 192.168.1.65 | danish | Calendar event created
+2026-11-26 14:08:06 | INFO | 192.168.1.25 | nadia | User logout
+2026-11-26 14:09:45 | INFO | 192.168.1.193 | fatima | API request processed
+2026-11-26 14:15:37 | INFO | 192.168.1.154 | nadia | File access granted
+2026-11-26 14:15:37 | INFO | 192.168.1.64 | chen | Document uploaded to share
+2026-11-26 14:18:17 | INFO | 192.168.1.180 | laila | Print job submitted
+2026-11-26 14:18:57 | INFO | 192.168.1.194 | george | Print job submitted
+2026-11-26 14:22:59 | INFO | 192.168.1.100 | imran | User login successful
+2026-11-26 14:27:54 | INFO | 192.168.1.40 | maria | Software update installed
+2026-11-26 14:28:59 | INFO | 192.168.1.204 | maria | File access granted
+2026-11-26 14:33:51 | INFO | 192.168.1.160 | bilal | Password changed successfully
+2026-11-26 14:35:15 | INFO | 192.168.1.111 | maria | Print job submitted
+2026-11-26 14:37:38 | INFO | 192.168.1.184 | laila | Print job submitted
+2026-11-26 14:38:16 | INFO | 192.168.1.231 | fatima | User login successful
+2026-11-26 14:46:03 | INFO | 192.168.1.84 | imran | Software update installed
+2026-11-26 14:46:24 | INFO | 192.168.1.223 | kamran | Software update installed
+2026-11-26 14:50:17 | INFO | 192.168.1.48 | nadia | Password changed successfully
+2026-11-26 14:50:45 | INFO | 192.168.1.245 | julia | Print job submitted
+2026-11-26 14:52:44 | INFO | 192.168.1.242 | maria | User login successful
+2026-11-26 14:53:38 | INFO | 192.168.1.13 | nadia | Email sent
+2026-11-26 14:58:17 | INFO | 192.168.1.179 | george | Backup job completed
+2026-11-26 15:01:36 | INFO | 192.168.1.160 | bilal | Password changed successfully
+2026-11-26 15:02:17 | INFO | 192.168.1.41 | laila | Session timeout - user logged out
+2026-11-26 15:03:14 | INFO | 192.168.1.105 | chen | Report generated
+2026-11-26 15:04:12 | INFO | 192.168.1.93 | george | Password changed successfully
+2026-11-26 15:09:06 | INFO | 192.168.1.232 | laila | Software update installed
+2026-11-26 15:09:36 | INFO | 192.168.1.119 | laila | Email sent
+2026-11-26 15:12:49 | INFO | 192.168.1.57 | chen | User logout
+2026-11-26 15:16:57 | INFO | 192.168.1.135 | fatima | Backup job completed
+2026-11-26 15:17:05 | INFO | 192.168.1.227 | nadia | User login successful
+2026-11-26 15:18:18 | INFO | 192.168.1.176 | bilal | Password changed successfully
+2026-11-26 15:21:53 | INFO | 192.168.1.15 | nadia | Report generated
+2026-11-26 15:31:08 | INFO | 192.168.1.71 | erin | Email sent
+2026-11-26 15:33:43 | INFO | 192.168.1.178 | kamran | Software update installed
+2026-11-26 15:45:51 | INFO | 192.168.1.148 | george | Backup job completed
+2026-11-26 15:48:27 | INFO | 192.168.1.158 | bilal | User logout
+2026-11-26 15:51:03 | INFO | 192.168.1.145 | hina | Print job submitted
+2026-11-26 15:52:00 | INFO | 192.168.1.131 | danish | Document uploaded to share
+2026-11-26 15:52:27 | INFO | 192.168.1.119 | kamran | Database query executed
+2026-11-26 15:54:44 | INFO | 192.168.1.233 | imran | VPN session established
+2026-11-26 15:55:10 | INFO | 192.168.1.162 | erin | Document uploaded to share
+2026-11-26 16:02:24 | INFO | 192.168.1.202 | nadia | Session timeout - user logged out
+2026-11-26 16:04:15 | INFO | 192.168.1.162 | bilal | Print job submitted
+2026-11-26 16:06:26 | INFO | 192.168.1.231 | kamran | User login successful
+2026-11-26 16:08:03 | INFO | 192.168.1.69 | imran | VPN session established
+2026-11-26 16:10:42 | INFO | 192.168.1.162 | alice | API request processed
+2026-11-26 16:14:32 | INFO | 192.168.1.111 | danish | Document uploaded to share
+2026-11-26 16:16:32 | INFO | 192.168.1.121 | omar | Email sent
+2026-11-26 16:17:21 | INFO | 192.168.1.189 | nadia | Password changed successfully
+2026-11-26 16:18:13 | INFO | 192.168.1.232 | fatima | Session timeout - user logged out
+2026-11-26 16:24:05 | INFO | 192.168.1.182 | george | Backup job completed
+2026-11-26 16:26:02 | INFO | 192.168.1.122 | nadia | User logout
+2026-11-26 16:29:08 | INFO | 192.168.1.250 | fatima | Calendar event created
+2026-11-26 16:29:55 | INFO | 192.168.1.86 | erin | User login successful
+2026-11-26 16:33:41 | INFO | 192.168.1.32 | erin | API request processed
+2026-11-26 16:45:04 | INFO | 192.168.1.242 | julia | Calendar event created
+2026-11-26 16:50:05 | INFO | 192.168.1.112 | chen | Email sent
+2026-11-26 16:50:38 | INFO | 192.168.1.20 | george | Backup job completed
+2026-11-26 16:54:32 | INFO | 192.168.1.226 | laila | Software update installed
+2026-11-26 16:55:35 | INFO | 192.168.1.48 | chen | Session timeout - user logged out
+2026-11-26 16:57:01 | INFO | 192.168.1.211 | laila | User login successful
+2026-11-26 16:57:25 | INFO | 192.168.1.122 | bilal | Session timeout - user logged out
+2026-11-26 18:15:36 | INFO | 192.168.1.177 | laila | Report generated
+2026-11-26 19:18:37 | INFO | 192.168.1.37 | nadia | API request processed
+2026-11-26 19:25:00 | INFO | 192.168.1.14 | kamran | Database query executed
+2026-11-27 00:01:43 | WARNING | 10.0.0.50 | guest | Account lockout triggered
+2026-11-27 02:23:39 | INFO | 192.168.1.85 | george | User logout
+2026-11-27 02:54:44 | WARNING | 10.0.0.37 | root | Large data transfer to external host
+2026-11-27 03:57:58 | WARNING | 10.0.0.37 | guest | Unauthorized sudo command
+2026-11-27 04:47:50 | INFO | 192.168.1.121 | bilal | User logout
+2026-11-27 07:05:09 | INFO | 192.168.1.61 | laila | Document uploaded to share
+2026-11-27 08:40:05 | INFO | 192.168.1.105 | nadia | User logout
+2026-11-27 09:00:13 | INFO | 192.168.1.83 | danish | Report generated
+2026-11-27 09:01:46 | INFO | 192.168.1.234 | laila | Backup job completed
+2026-11-27 09:02:52 | INFO | 192.168.1.30 | alice | API request processed
+2026-11-27 09:08:35 | INFO | 192.168.1.146 | imran | User login successful
+2026-11-27 09:09:57 | INFO | 192.168.1.89 | chen | Email sent
+2026-11-27 09:14:33 | INFO | 192.168.1.23 | george | Password changed successfully
+2026-11-27 09:21:46 | INFO | 192.168.1.120 | laila | API request processed
+2026-11-27 09:39:23 | INFO | 192.168.1.185 | chen | Backup job completed
+2026-11-27 09:40:23 | INFO | 192.168.1.163 | hina | VPN session established
+2026-11-27 09:43:03 | INFO | 192.168.1.123 | maria | VPN session established
+2026-11-27 09:44:07 | INFO | 192.168.1.165 | chen | Email sent
+2026-11-27 09:50:13 | INFO | 192.168.1.226 | nadia | API request processed
+2026-11-27 09:50:49 | INFO | 192.168.1.66 | george | Report generated
+2026-11-27 09:55:18 | INFO | 192.168.1.62 | danish | Email sent
+2026-11-27 09:57:38 | INFO | 192.168.1.102 | kamran | Password changed successfully
+2026-11-27 09:58:14 | INFO | 192.168.1.107 | julia | Database query executed
+2026-11-27 10:05:29 | INFO | 192.168.1.50 | maria | User logout
+2026-11-27 10:15:32 | INFO | 192.168.1.136 | bilal | Document uploaded to share
+2026-11-27 10:16:02 | INFO | 192.168.1.62 | nadia | Software update installed
+2026-11-27 10:16:15 | INFO | 192.168.1.200 | imran | Database query executed
+2026-11-27 10:24:54 | INFO | 192.168.1.65 | maria | User login failed - mistyped password
+2026-11-27 10:34:22 | INFO | 192.168.1.64 | omar | Email sent
+2026-11-27 10:35:02 | INFO | 192.168.1.155 | erin | Print job submitted
+2026-11-27 10:35:52 | INFO | 192.168.1.19 | bilal | VPN session established
+2026-11-27 10:35:57 | INFO | 192.168.1.107 | imran | File access granted
+2026-11-27 10:36:34 | INFO | 192.168.1.172 | alice | Email sent
+2026-11-27 10:36:59 | INFO | 192.168.1.131 | julia | Session timeout - user logged out
+2026-11-27 10:42:26 | INFO | 192.168.1.102 | julia | Document uploaded to share
+2026-11-27 10:48:55 | INFO | 192.168.1.236 | maria | Calendar event created
+2026-11-27 10:49:35 | INFO | 192.168.1.154 | maria | Report generated
+2026-11-27 10:50:05 | INFO | 192.168.1.212 | danish | User login successful
+2026-11-27 10:56:42 | INFO | 192.168.1.131 | maria | Document uploaded to share
+2026-11-27 10:57:18 | INFO | 192.168.1.81 | maria | Database query executed
+2026-11-27 10:57:43 | INFO | 192.168.1.141 | bilal | Software update installed
+2026-11-27 11:15:01 | INFO | 192.168.1.173 | erin | Session timeout - user logged out
+2026-11-27 11:32:12 | INFO | 192.168.1.39 | alice | Database query executed
+2026-11-27 11:32:45 | INFO | 192.168.1.169 | kamran | Session timeout - user logged out
+2026-11-27 11:36:02 | INFO | 192.168.1.79 | fatima | Database query executed
+2026-11-27 11:36:18 | INFO | 192.168.1.214 | danish | Software update installed
+2026-11-27 11:41:53 | INFO | 192.168.1.176 | danish | API request processed
+2026-11-27 11:43:43 | INFO | 192.168.1.218 | alice | VPN session established
+2026-11-27 11:48:26 | INFO | 192.168.1.66 | george | User login successful
+2026-11-27 12:00:55 | INFO | 192.168.1.229 | bilal | Print job submitted
+2026-11-27 12:01:02 | INFO | 192.168.1.70 | alice | Backup job completed
+2026-11-27 12:01:50 | INFO | 192.168.1.242 | alice | Report generated
+2026-11-27 12:06:04 | INFO | 192.168.1.23 | erin | File access granted
+2026-11-27 12:08:09 | INFO | 192.168.1.234 | nadia | File access granted
+2026-11-27 12:08:29 | INFO | 192.168.1.151 | maria | Email sent
+2026-11-27 12:16:07 | INFO | 192.168.1.149 | maria | VPN session established
+2026-11-27 12:17:37 | INFO | 192.168.1.121 | nadia | User logout
+2026-11-27 12:19:14 | INFO | 192.168.1.104 | fatima | File access granted
+2026-11-27 12:26:09 | INFO | 192.168.1.30 | kamran | Password changed successfully
+2026-11-27 12:26:43 | INFO | 192.168.1.151 | erin | User logout
+2026-11-27 12:26:49 | INFO | 192.168.1.149 | george | Email sent
+2026-11-27 12:31:09 | INFO | 192.168.1.57 | hina | Email sent
+2026-11-27 12:35:36 | INFO | 192.168.1.228 | laila | API request processed
+2026-11-27 12:37:29 | INFO | 192.168.1.84 | laila | Email sent
+2026-11-27 12:38:46 | INFO | 192.168.1.155 | imran | User login successful
+2026-11-27 12:41:24 | INFO | 192.168.1.138 | omar | Calendar event created
+2026-11-27 12:43:17 | INFO | 192.168.1.206 | chen | File access granted
+2026-11-27 12:44:07 | INFO | 192.168.1.208 | julia | Document uploaded to share
+2026-11-27 12:44:36 | INFO | 192.168.1.21 | bilal | VPN session established
+2026-11-27 12:55:33 | INFO | 192.168.1.52 | julia | Calendar event created
+2026-11-27 13:01:30 | INFO | 192.168.1.81 | chen | API request processed
+2026-11-27 13:03:27 | INFO | 192.168.1.77 | hina | User login successful
+2026-11-27 13:05:32 | INFO | 192.168.1.46 | bilal | Database query executed
+2026-11-27 13:07:38 | INFO | 192.168.1.141 | george | File access granted
+2026-11-27 13:08:19 | INFO | 192.168.1.96 | maria | Email sent
+2026-11-27 13:09:29 | INFO | 192.168.1.87 | danish | Session timeout - user logged out
+2026-11-27 13:12:08 | INFO | 192.168.1.22 | erin | File access granted
+2026-11-27 13:13:47 | INFO | 192.168.1.166 | kamran | Print job submitted
+2026-11-27 13:14:27 | INFO | 192.168.1.25 | danish | Password changed successfully
+2026-11-27 13:21:36 | INFO | 192.168.1.32 | erin | User login successful
+2026-11-27 13:29:57 | INFO | 192.168.1.93 | chen | Session timeout - user logged out
+2026-11-27 13:30:10 | INFO | 192.168.1.92 | nadia | Report generated
+2026-11-27 13:31:37 | INFO | 192.168.1.33 | george | User login successful
+2026-11-27 13:41:24 | INFO | 192.168.1.32 | george | Email sent
+2026-11-27 13:49:07 | INFO | 192.168.1.80 | imran | Backup job completed
+2026-11-27 13:58:53 | INFO | 192.168.1.131 | laila | Report generated
+2026-11-27 14:00:25 | INFO | 192.168.1.126 | bilal | User login successful
+2026-11-27 14:01:03 | INFO | 192.168.1.108 | danish | File access granted
+2026-11-27 14:02:57 | INFO | 192.168.1.114 | bilal | Document uploaded to share
+2026-11-27 14:05:10 | INFO | 192.168.1.182 | maria | VPN session established
+2026-11-27 14:07:08 | INFO | 192.168.1.116 | imran | Password changed successfully
+2026-11-27 14:08:55 | INFO | 192.168.1.92 | george | Document uploaded to share
+2026-11-27 14:13:26 | INFO | 192.168.1.145 | fatima | File access granted
+2026-11-27 14:13:55 | INFO | 192.168.1.118 | chen | Password changed successfully
+2026-11-27 14:18:24 | INFO | 192.168.1.156 | nadia | Backup job completed
+2026-11-27 14:21:26 | INFO | 192.168.1.138 | chen | Backup job completed
+2026-11-27 14:21:49 | INFO | 192.168.1.81 | maria | Vulnerability scanning job finished by IT
+2026-11-27 14:21:50 | INFO | 192.168.1.44 | hina | Document uploaded to share
+2026-11-27 14:25:41 | INFO | 192.168.1.96 | george | Document uploaded to share
+2026-11-27 14:31:19 | INFO | 192.168.1.92 | hina | Calendar event created
+2026-11-27 14:44:04 | INFO | 192.168.1.214 | danish | Print job submitted
+2026-11-27 14:46:11 | INFO | 192.168.1.199 | george | File access granted
+2026-11-27 14:52:31 | INFO | 192.168.1.127 | fatima | Report generated
+2026-11-27 15:00:50 | INFO | 192.168.1.131 | chen | User login successful
+2026-11-27 15:01:48 | INFO | 192.168.1.79 | julia | Document uploaded to share
+2026-11-27 15:02:05 | INFO | 192.168.1.31 | kamran | User login successful
+2026-11-27 15:02:27 | INFO | 192.168.1.220 | kamran | Software update installed
+2026-11-27 15:06:02 | INFO | 192.168.1.61 | erin | User login successful
+2026-11-27 15:10:54 | INFO | 192.168.1.113 | laila | Software update installed
+2026-11-27 15:12:45 | INFO | 192.168.1.22 | alice | Software update installed
+2026-11-27 15:14:01 | INFO | 192.168.1.232 | danish | User logout
+2026-11-27 15:18:42 | INFO | 192.168.1.175 | omar | API request processed
+2026-11-27 15:25:47 | INFO | 192.168.1.26 | george | Database query executed
+2026-11-27 15:27:28 | INFO | 192.168.1.116 | erin | Calendar event created
+2026-11-27 15:30:29 | INFO | 192.168.1.29 | julia | Database query executed
+2026-11-27 15:31:29 | INFO | 192.168.1.194 | george | Backup job completed
+2026-11-27 15:32:59 | INFO | 192.168.1.123 | julia | Database query executed
+2026-11-27 15:33:21 | WARNING | 10.0.0.99 | svc_backup | Malware signature detected
+2026-11-27 15:33:47 | INFO | 192.168.1.83 | julia | User login successful
+2026-11-27 15:34:18 | INFO | 192.168.1.125 | fatima | Backup job completed
+2026-11-27 15:34:19 | INFO | 192.168.1.196 | imran | API request processed
+2026-11-27 15:35:51 | INFO | 192.168.1.153 | omar | API request processed
+2026-11-27 15:38:10 | INFO | 192.168.1.182 | kamran | User login successful
+2026-11-27 15:38:57 | INFO | 192.168.1.152 | kamran | Software update installed
+2026-11-27 15:40:11 | INFO | 192.168.1.100 | chen | Software update installed
+2026-11-27 15:41:12 | INFO | 192.168.1.214 | julia | Document uploaded to share
+2026-11-27 15:41:51 | INFO | 192.168.1.25 | laila | Backup job completed
+2026-11-27 15:47:18 | INFO | 192.168.1.66 | fatima | Email sent
+2026-11-27 15:48:08 | INFO | 192.168.1.64 | danish | VPN session established
+2026-11-27 15:54:41 | INFO | 192.168.1.66 | alice | Calendar event created
+2026-11-27 16:08:12 | INFO | 192.168.1.126 | erin | Software update installed
+2026-11-27 16:09:11 | INFO | 192.168.1.103 | bilal | Password changed successfully
+2026-11-27 16:10:24 | INFO | 192.168.1.90 | imran | Calendar event created
+2026-11-27 16:14:23 | INFO | 192.168.1.80 | erin | Backup job completed
+2026-11-27 16:15:43 | INFO | 192.168.1.97 | erin | Report generated
+2026-11-27 16:18:26 | INFO | 192.168.1.130 | maria | Backup job completed
+2026-11-27 16:30:57 | INFO | 192.168.1.161 | erin | Backup job completed
+2026-11-27 16:33:59 | INFO | 192.168.1.27 | nadia | Backup job completed
+2026-11-27 16:34:20 | INFO | 192.168.1.74 | nadia | Password changed successfully
+2026-11-27 16:37:09 | INFO | 192.168.1.154 | alice | Report generated
+2026-11-27 16:38:19 | INFO | 192.168.1.54 | chen | Session timeout - user logged out
+2026-11-27 16:38:40 | INFO | 192.168.1.49 | alice | VPN session established
+2026-11-27 16:39:30 | INFO | 192.168.1.83 | omar | Document uploaded to share
+2026-11-27 16:52:03 | INFO | 192.168.1.207 | erin | User logout
+2026-11-27 16:52:12 | INFO | 192.168.1.206 | kamran | Software update installed
+2026-11-27 16:54:09 | INFO | 192.168.1.222 | bilal | User login successful
+2026-11-27 17:38:52 | INFO | 192.168.1.81 | bilal | Backup job completed
+2026-11-27 18:04:38 | INFO | 192.168.1.51 | maria | Session timeout - user logged out
+2026-11-27 19:14:52 | INFO | 192.168.1.250 | chen | API request processed
+2026-11-27 23:46:43 | INFO | 192.168.1.240 | imran | Backup job completed
+2026-11-28 00:21:40 | INFO | 192.168.1.117 | george | API request processed
+2026-11-28 03:07:48 | WARNING | 10.0.0.37 | guest | Account lockout triggered
+2026-11-28 03:36:36 | WARNING | 10.0.0.99 | test | Unauthorized sudo command
+2026-11-28 08:11:49 | INFO | 192.168.1.139 | maria | Document uploaded to share
+2026-11-28 08:50:20 | INFO | 192.168.1.147 | maria | API request processed
+2026-11-28 09:00:37 | INFO | 192.168.1.232 | imran | Calendar event created
+2026-11-28 09:01:24 | INFO | 192.168.1.195 | erin | Report generated
+2026-11-28 09:06:35 | INFO | 192.168.1.249 | fatima | Email sent
+2026-11-28 09:08:22 | INFO | 192.168.1.46 | george | Backup job completed
+2026-11-28 09:08:32 | INFO | 192.168.1.62 | bilal | Database query executed
+2026-11-28 09:19:59 | INFO | 192.168.1.175 | danish | Software update installed
+2026-11-28 09:22:43 | INFO | 192.168.1.194 | hina | Software update installed
+2026-11-28 09:24:14 | INFO | 192.168.1.121 | alice | Backup job completed
+2026-11-28 09:28:02 | INFO | 192.168.1.132 | chen | Print job submitted
+2026-11-28 09:33:17 | INFO | 192.168.1.90 | alice | Backup job completed
+2026-11-28 09:34:42 | INFO | 192.168.1.124 | maria | VPN session established
+2026-11-28 09:35:45 | INFO | 192.168.1.181 | kamran | Database query executed
+2026-11-28 09:35:54 | INFO | 192.168.1.111 | laila | Report generated
+2026-11-28 09:39:48 | INFO | 192.168.1.191 | fatima | Software update installed
+2026-11-28 09:46:48 | INFO | 192.168.1.168 | erin | Software update installed
+2026-11-28 09:52:48 | INFO | 192.168.1.105 | maria | Password changed successfully
+2026-11-28 09:54:09 | INFO | 192.168.1.189 | bilal | Software update installed
+2026-11-28 09:58:03 | INFO | 192.168.1.239 | chen | User login successful
+2026-11-28 10:00:32 | INFO | 192.168.1.241 | hina | Session timeout - user logged out
+2026-11-28 10:00:43 | INFO | 192.168.1.83 | danish | Software update installed
+2026-11-28 10:04:17 | INFO | 192.168.1.39 | maria | Report generated
+2026-11-28 10:07:15 | INFO | 192.168.1.192 | kamran | Email sent
+2026-11-28 10:14:33 | INFO | 192.168.1.27 | erin | Session timeout - user logged out
+2026-11-28 10:23:23 | INFO | 192.168.1.31 | erin | Report generated
+2026-11-28 10:24:23 | INFO | 192.168.1.116 | kamran | API request processed
+2026-11-28 10:26:55 | INFO | 192.168.1.230 | hina | Backup job completed
+2026-11-28 10:27:53 | INFO | 192.168.1.226 | erin | Print job submitted
+2026-11-28 10:28:36 | INFO | 192.168.1.222 | laila | File access granted
+2026-11-28 10:29:18 | INFO | 192.168.1.238 | erin | Session timeout - user logged out
+2026-11-28 10:29:55 | INFO | 192.168.1.92 | omar | File access granted
+2026-11-28 10:34:34 | INFO | 192.168.1.243 | imran | VPN session established
+2026-11-28 10:35:38 | INFO | 192.168.1.183 | george | Calendar event created
+2026-11-28 10:40:25 | INFO | 192.168.1.27 | maria | Document uploaded to share
+2026-11-28 10:44:01 | INFO | 192.168.1.78 | george | User login successful
+2026-11-28 10:47:17 | INFO | 192.168.1.195 | danish | Software update installed
+2026-11-28 10:50:24 | INFO | 192.168.1.147 | chen | Print job submitted
+2026-11-28 10:51:38 | INFO | 192.168.1.64 | maria | Report generated
+2026-11-28 10:57:56 | INFO | 192.168.1.232 | danish | Session timeout - user logged out
+2026-11-28 10:59:36 | INFO | 192.168.1.58 | julia | Calendar event created
+2026-11-28 11:00:16 | INFO | 192.168.1.28 | laila | User login successful
+2026-11-28 11:00:42 | INFO | 192.168.1.105 | george | VPN session established
+2026-11-28 11:05:28 | INFO | 192.168.1.240 | nadia | Database query executed
+2026-11-28 11:11:28 | INFO | 192.168.1.159 | fatima | Database query executed
+2026-11-28 11:12:37 | INFO | 192.168.1.62 | fatima | Report generated
+2026-11-28 11:14:13 | INFO | 192.168.1.85 | hina | Calendar event created
+2026-11-28 11:16:27 | INFO | 192.168.1.128 | bilal | User logout
+2026-11-28 11:24:50 | INFO | 192.168.1.248 | fatima | File access granted
+2026-11-28 11:28:50 | INFO | 192.168.1.52 | erin | Session timeout - user logged out
+2026-11-28 11:30:52 | INFO | 192.168.1.12 | imran | Document uploaded to share
+2026-11-28 11:44:06 | INFO | 192.168.1.25 | imran | Report generated
+2026-11-28 11:48:26 | INFO | 192.168.1.102 | imran | Report generated
+2026-11-28 11:53:08 | INFO | 192.168.1.28 | hina | Calendar event created
+2026-11-28 11:55:35 | INFO | 192.168.1.131 | imran | Print job submitted
+2026-11-28 11:55:44 | INFO | 192.168.1.58 | laila | Session timeout - user logged out
+2026-11-28 11:56:03 | INFO | 192.168.1.39 | maria | Backup job completed
+2026-11-28 11:56:45 | INFO | 192.168.1.84 | erin | Backup job completed
+2026-11-28 11:57:06 | INFO | 192.168.1.206 | maria | Session timeout - user logged out
+2026-11-28 12:08:05 | INFO | 192.168.1.181 | george | Calendar event created
+2026-11-28 12:09:37 | INFO | 192.168.1.119 | kamran | Document uploaded to share
+2026-11-28 12:15:50 | INFO | 192.168.1.17 | nadia | Print job submitted
+2026-11-28 12:17:17 | WARNING | 10.0.0.13 | svc_backup | Unauthorized sudo command
+2026-11-28 12:21:17 | INFO | 192.168.1.201 | kamran | Calendar event created
+2026-11-28 12:24:46 | INFO | 192.168.1.215 | imran | Document uploaded to share
+2026-11-28 12:29:58 | INFO | 192.168.1.158 | imran | VPN session established
+2026-11-28 12:30:53 | INFO | 192.168.1.105 | danish | User logout
+2026-11-28 12:31:24 | INFO | 192.168.1.143 | george | Session timeout - user logged out
+2026-11-28 12:33:14 | INFO | 192.168.1.130 | alice | Session timeout - user logged out
+2026-11-28 12:34:36 | INFO | 192.168.1.199 | nadia | Print job submitted
+2026-11-28 12:36:53 | INFO | 192.168.1.36 | alice | Print job submitted
+2026-11-28 12:43:26 | INFO | 192.168.1.135 | george | Calendar event created
+2026-11-28 12:48:38 | INFO | 192.168.1.244 | laila | Print job submitted
+2026-11-28 12:48:44 | INFO | 192.168.1.240 | bilal | Session timeout - user logged out
+2026-11-28 12:50:25 | INFO | 192.168.1.18 | alice | Vulnerability scanning job finished by IT
+2026-11-28 12:51:05 | INFO | 192.168.1.247 | imran | Database query executed
+2026-11-28 12:52:11 | INFO | 192.168.1.198 | nadia | User logout
+2026-11-28 12:52:22 | INFO | 192.168.1.150 | fatima | Backup job completed
+2026-11-28 12:59:18 | INFO | 192.168.1.42 | bilal | User login successful
+2026-11-28 12:59:50 | INFO | 192.168.1.129 | laila | User logout
+2026-11-28 13:10:03 | INFO | 192.168.1.44 | erin | User logout
+2026-11-28 13:12:20 | INFO | 192.168.1.214 | george | Database query executed
+2026-11-28 13:15:15 | INFO | 192.168.1.151 | chen | Software update installed
+2026-11-28 13:19:19 | INFO | 192.168.1.235 | danish | Print job submitted
+2026-11-28 13:27:22 | INFO | 192.168.1.205 | maria | Software update installed
+2026-11-28 13:28:15 | INFO | 192.168.1.41 | chen | Database query executed
+2026-11-28 13:30:58 | INFO | 192.168.1.94 | laila | File access granted
+2026-11-28 13:33:06 | INFO | 192.168.1.21 | alice | User login successful
+2026-11-28 13:36:40 | INFO | 192.168.1.245 | nadia | API request processed
+2026-11-28 13:54:03 | INFO | 192.168.1.194 | laila | Calendar event created
+2026-11-28 13:56:35 | INFO | 192.168.1.113 | bilal | Document uploaded to share
+2026-11-28 13:57:59 | INFO | 192.168.1.184 | maria | File access granted
+2026-11-28 14:04:03 | INFO | 192.168.1.165 | omar | User login successful
+2026-11-28 14:04:25 | INFO | 192.168.1.244 | nadia | Database query executed
+2026-11-28 14:10:43 | INFO | 192.168.1.122 | chen | Calendar event created
+2026-11-28 14:14:55 | INFO | 192.168.1.154 | danish | Backup job completed
+2026-11-28 14:19:15 | INFO | 192.168.1.239 | julia | Password changed successfully
+2026-11-28 14:24:21 | INFO | 192.168.1.179 | bilal | User login successful
+2026-11-28 14:27:06 | INFO | 192.168.1.135 | alice | Email sent
+2026-11-28 14:30:29 | INFO | 192.168.1.225 | omar | Email sent
+2026-11-28 14:31:07 | INFO | 192.168.1.212 | julia | Print job submitted
+2026-11-28 14:33:11 | INFO | 192.168.1.175 | bilal | Database query executed
+2026-11-28 14:38:27 | INFO | 192.168.1.225 | george | Software update installed
+2026-11-28 14:41:04 | INFO | 192.168.1.231 | kamran | Email sent
+2026-11-28 14:45:07 | INFO | 192.168.1.157 | danish | Document uploaded to share
+2026-11-28 14:48:58 | INFO | 192.168.1.137 | omar | User login successful
+2026-11-28 14:51:20 | INFO | 192.168.1.25 | hina | User login successful
+2026-11-28 14:52:16 | INFO | 192.168.1.175 | george | Calendar event created
+2026-11-28 14:54:36 | INFO | 192.168.1.39 | kamran | User login successful
+2026-11-28 14:54:55 | INFO | 192.168.1.189 | imran | User login failed - mistyped password
+2026-11-28 14:54:59 | INFO | 192.168.1.122 | fatima | File access granted
+2026-11-28 14:58:02 | INFO | 192.168.1.208 | julia | Software update installed
+2026-11-28 15:00:07 | WARNING | 10.0.0.66 | chen | Unauthorized sudo command
+2026-11-28 15:01:23 | INFO | 192.168.1.73 | hina | Backup job completed
+2026-11-28 15:01:46 | INFO | 192.168.1.70 | erin | File access granted
+2026-11-28 15:12:21 | INFO | 192.168.1.56 | chen | Software update installed
+2026-11-28 15:13:46 | INFO | 192.168.1.133 | bilal | User logout
+2026-11-28 15:22:35 | INFO | 192.168.1.155 | julia | Email sent
+2026-11-28 15:31:23 | INFO | 192.168.1.103 | laila | Calendar event created
+2026-11-28 15:33:38 | INFO | 192.168.1.52 | fatima | Report generated
+2026-11-28 15:35:38 | INFO | 192.168.1.137 | alice | Password changed successfully
+2026-11-28 15:37:05 | INFO | 192.168.1.216 | bilal | API request processed
+2026-11-28 15:37:09 | INFO | 192.168.1.191 | danish | VPN session established
+2026-11-28 15:47:49 | INFO | 192.168.1.213 | maria | Password changed successfully
+2026-11-28 15:52:28 | INFO | 192.168.1.123 | julia | API request processed
+2026-11-28 15:53:31 | INFO | 192.168.1.54 | chen | VPN session established
+2026-11-28 15:53:36 | INFO | 192.168.1.215 | kamran | Document uploaded to share
+2026-11-28 15:56:29 | INFO | 192.168.1.156 | danish | Report generated
+2026-11-28 15:56:33 | INFO | 192.168.1.207 | bilal | VPN session established
+2026-11-28 16:00:42 | INFO | 192.168.1.125 | erin | Database query executed
+2026-11-28 16:00:58 | INFO | 192.168.1.18 | chen | Print job submitted
+2026-11-28 16:03:10 | WARNING | 10.0.0.50 | svc_backup | SQL injection attempt detected
+2026-11-28 16:03:18 | INFO | 192.168.1.220 | fatima | Document uploaded to share
+2026-11-28 16:03:55 | INFO | 192.168.1.99 | laila | Email sent
+2026-11-28 16:06:54 | INFO | 192.168.1.38 | george | Password changed successfully
+2026-11-28 16:07:44 | INFO | 192.168.1.231 | kamran | API request processed
+2026-11-28 16:08:30 | INFO | 192.168.1.216 | george | VPN session established
+2026-11-28 16:11:49 | INFO | 192.168.1.13 | erin | Password changed successfully
+2026-11-28 16:18:05 | INFO | 192.168.1.213 | alice | Document uploaded to share
+2026-11-28 16:21:42 | INFO | 192.168.1.66 | kamran | Print job submitted
+2026-11-28 16:24:34 | INFO | 192.168.1.36 | julia | VPN session established
+2026-11-28 16:24:41 | INFO | 192.168.1.33 | hina | VPN session established
+2026-11-28 16:26:14 | INFO | 192.168.1.86 | omar | Document uploaded to share
+2026-11-28 16:27:48 | INFO | 192.168.1.29 | julia | Password changed successfully
+2026-11-28 16:28:12 | INFO | 192.168.1.220 | george | Backup job completed
+2026-11-28 16:36:05 | INFO | 192.168.1.236 | imran | Backup job completed
+2026-11-28 16:47:48 | INFO | 192.168.1.124 | fatima | VPN session established
+2026-11-28 16:48:35 | INFO | 192.168.1.240 | kamran | Document uploaded to share
+2026-11-28 16:49:39 | INFO | 192.168.1.32 | omar | Database query executed
+2026-11-28 16:50:14 | INFO | 192.168.1.166 | kamran | Backup job completed
+2026-11-28 16:51:44 | INFO | 192.168.1.30 | alice | User login successful
+2026-11-28 16:53:39 | WARNING | 10.0.0.99 | root | Malware signature detected
+2026-11-28 16:59:26 | INFO | 192.168.1.77 | george | Password changed successfully
+2026-11-28 17:18:49 | INFO | 192.168.1.129 | nadia | API request processed
+2026-11-28 18:32:16 | INFO | 192.168.1.167 | omar | Print job submitted
+2026-11-28 19:18:48 | INFO | 192.168.1.62 | kamran | Document uploaded to share
+2026-11-28 22:32:04 | INFO | 192.168.1.18 | nadia | Document uploaded to share
+2026-11-28 23:55:30 | WARNING | 10.0.0.13 | root | Privilege escalation attempt
+2026-11-29 00:05:30 | WARNING | 203.0.113.45 | root | Outbound connection to known C2 address
+2026-11-29 01:24:22 | INFO | 192.168.1.175 | julia | Document uploaded to share
+2026-11-29 01:25:42 | WARNING | 10.0.0.13 | guest | Outbound connection to known C2 address
+2026-11-29 02:48:58 | INFO | 192.168.1.151 | nadia | Report generated
+2026-11-29 02:50:13 | WARNING | 203.0.113.45 | admin | Large data transfer to external host
+2026-11-29 07:00:22 | INFO | 192.168.1.181 | bilal | User login successful
+2026-11-29 07:43:46 | INFO | 192.168.1.187 | danish | Print job submitted
+2026-11-29 07:59:40 | INFO | 192.168.1.224 | bilal | Database query executed
+2026-11-29 08:20:01 | INFO | 192.168.1.244 | nadia | Report generated
+2026-11-29 09:04:25 | INFO | 192.168.1.231 | kamran | Print job submitted
+2026-11-29 09:11:39 | INFO | 192.168.1.211 | fatima | User login successful
+2026-11-29 09:12:15 | WARNING | 10.0.0.37 | root | Malware signature detected
+2026-11-29 09:15:48 | INFO | 192.168.1.93 | maria | User login successful
+2026-11-29 09:16:44 | INFO | 192.168.1.201 | imran | User logout
+2026-11-29 09:17:35 | INFO | 192.168.1.179 | george | Software update installed
+2026-11-29 09:20:04 | INFO | 192.168.1.102 | laila | Software update installed
+2026-11-29 09:21:35 | INFO | 192.168.1.28 | danish | Session timeout - user logged out
+2026-11-29 09:24:03 | INFO | 192.168.1.230 | alice | Session timeout - user logged out
+2026-11-29 09:26:20 | INFO | 192.168.1.39 | george | Backup job completed
+2026-11-29 09:32:54 | INFO | 192.168.1.238 | bilal | API request processed
+2026-11-29 09:34:10 | INFO | 192.168.1.36 | maria | Print job submitted
+2026-11-29 09:36:39 | INFO | 192.168.1.222 | bilal | User logout
+2026-11-29 09:36:48 | INFO | 192.168.1.18 | nadia | API request processed
+2026-11-29 09:37:47 | INFO | 192.168.1.146 | maria | Software update installed
+2026-11-29 09:38:40 | INFO | 192.168.1.108 | bilal | Database query executed
+2026-11-29 09:39:53 | INFO | 192.168.1.118 | fatima | User login successful
+2026-11-29 09:49:21 | INFO | 192.168.1.17 | george | Report generated
+2026-11-29 09:56:21 | INFO | 192.168.1.104 | omar | Email sent
+2026-11-29 10:09:30 | INFO | 192.168.1.117 | kamran | Database query executed
+2026-11-29 10:12:37 | INFO | 192.168.1.230 | fatima | Calendar event created
+2026-11-29 10:13:07 | WARNING | 203.0.113.77 | test | Outbound connection to known C2 address
+2026-11-29 10:13:38 | INFO | 192.168.1.193 | maria | User logout
+2026-11-29 10:16:25 | INFO | 192.168.1.16 | kamran | Backup job completed
+2026-11-29 10:16:47 | INFO | 192.168.1.92 | omar | VPN session established
+2026-11-29 10:21:52 | INFO | 192.168.1.205 | danish | Document uploaded to share
+2026-11-29 10:30:23 | INFO | 192.168.1.111 | kamran | User login successful
+2026-11-29 10:31:05 | INFO | 192.168.1.43 | laila | User logout
+2026-11-29 10:33:35 | INFO | 192.168.1.137 | nadia | User logout
+2026-11-29 10:35:16 | INFO | 192.168.1.50 | fatima | Document uploaded to share
+2026-11-29 10:35:45 | INFO | 192.168.1.88 | laila | Password changed successfully
+2026-11-29 10:35:50 | INFO | 192.168.1.229 | kamran | Print job submitted
+2026-11-29 10:35:55 | INFO | 192.168.1.13 | laila | User logout
+2026-11-29 10:37:03 | INFO | 192.168.1.10 | laila | Backup job completed
+2026-11-29 10:43:42 | INFO | 192.168.1.65 | alice | Report generated
+2026-11-29 10:48:02 | INFO | 192.168.1.39 | imran | Password changed successfully
+2026-11-29 10:49:02 | INFO | 192.168.1.16 | danish | User logout
+2026-11-29 10:52:03 | INFO | 192.168.1.70 | george | Document uploaded to share
+2026-11-29 10:52:12 | INFO | 192.168.1.165 | imran | Document uploaded to share
+2026-11-29 10:59:27 | INFO | 192.168.1.126 | fatima | Document uploaded to share
+2026-11-29 10:59:49 | INFO | 192.168.1.226 | maria | Print job submitted
+2026-11-29 11:02:36 | INFO | 192.168.1.73 | george | Email sent
+2026-11-29 11:03:14 | INFO | 192.168.1.69 | alice | Calendar event created
+2026-11-29 11:09:03 | INFO | 192.168.1.180 | bilal | User login successful
+2026-11-29 11:09:45 | INFO | 192.168.1.210 | maria | Document uploaded to share
+2026-11-29 11:12:37 | INFO | 192.168.1.188 | maria | User logout
+2026-11-29 11:17:59 | INFO | 192.168.1.49 | laila | Calendar event created
+2026-11-29 11:19:26 | INFO | 192.168.1.12 | omar | Calendar event created
+2026-11-29 11:24:32 | INFO | 192.168.1.63 | maria | Calendar event created
+2026-11-29 11:25:42 | INFO | 192.168.1.211 | laila | File access granted
+2026-11-29 11:26:03 | INFO | 192.168.1.56 | erin | User login successful
+2026-11-29 11:26:40 | INFO | 192.168.1.105 | alice | API request processed
+2026-11-29 11:36:03 | INFO | 192.168.1.12 | nadia | Document uploaded to share
+2026-11-29 11:39:03 | INFO | 192.168.1.69 | erin | User login successful
+2026-11-29 11:41:10 | INFO | 192.168.1.201 | george | Email sent
+2026-11-29 11:42:26 | INFO | 192.168.1.167 | julia | API request processed
+2026-11-29 11:42:35 | INFO | 192.168.1.18 | hina | Session timeout - user logged out
+2026-11-29 11:49:23 | INFO | 192.168.1.121 | laila | Backup job completed
+2026-11-29 11:52:47 | INFO | 192.168.1.109 | kamran | User login successful
+2026-11-29 12:03:03 | INFO | 192.168.1.219 | maria | User logout
+2026-11-29 12:05:35 | INFO | 192.168.1.11 | chen | Email sent
+2026-11-29 12:06:09 | INFO | 192.168.1.221 | alice | Email sent
+2026-11-29 12:13:06 | INFO | 192.168.1.180 | maria | Session timeout - user logged out
+2026-11-29 12:14:01 | INFO | 192.168.1.200 | nadia | Database query executed
+2026-11-29 12:18:54 | INFO | 192.168.1.27 | kamran | Password changed successfully
+2026-11-29 12:21:27 | INFO | 192.168.1.165 | julia | File access granted
+2026-11-29 12:23:52 | INFO | 192.168.1.201 | alice | Report generated
+2026-11-29 12:26:00 | INFO | 192.168.1.119 | erin | User login successful
+2026-11-29 12:37:26 | INFO | 192.168.1.58 | bilal | Report generated
+2026-11-29 12:38:15 | INFO | 192.168.1.47 | kamran | Database query executed
+2026-11-29 12:39:53 | INFO | 192.168.1.96 | maria | Backup job completed
+2026-11-29 12:44:20 | INFO | 192.168.1.114 | nadia | Software update installed
+2026-11-29 12:46:13 | INFO | 192.168.1.125 | bilal | Password changed successfully
+2026-11-29 12:54:25 | INFO | 192.168.1.167 | fatima | User login successful
+2026-11-29 12:59:15 | INFO | 192.168.1.142 | hina | API request processed
+2026-11-29 12:59:58 | INFO | 192.168.1.143 | julia | Document uploaded to share
+2026-11-29 13:00:04 | INFO | 192.168.1.133 | hina | Password changed successfully
+2026-11-29 13:03:31 | INFO | 192.168.1.193 | george | Print job submitted
+2026-11-29 13:05:38 | INFO | 192.168.1.104 | bilal | Session timeout - user logged out
+2026-11-29 13:07:15 | INFO | 192.168.1.69 | bilal | Report generated
+2026-11-29 13:19:41 | INFO | 192.168.1.21 | omar | Report generated
+2026-11-29 13:26:53 | INFO | 192.168.1.31 | julia | File access granted
+2026-11-29 13:30:30 | INFO | 192.168.1.140 | bilal | Document uploaded to share
+2026-11-29 13:42:45 | INFO | 192.168.1.243 | imran | Password changed successfully
+2026-11-29 13:43:23 | INFO | 192.168.1.82 | nadia | API request processed
+2026-11-29 13:43:29 | INFO | 192.168.1.186 | laila | Document uploaded to share
+2026-11-29 13:50:30 | INFO | 192.168.1.220 | danish | Password changed successfully
+2026-11-29 13:51:21 | INFO | 192.168.1.138 | kamran | User logout
+2026-11-29 13:51:27 | INFO | 192.168.1.212 | omar | Session timeout - user logged out
+2026-11-29 13:56:05 | INFO | 192.168.1.238 | erin | Report generated
+2026-11-29 14:00:49 | INFO | 192.168.1.151 | george | User login successful
+2026-11-29 14:05:08 | INFO | 192.168.1.181 | maria | Session timeout - user logged out
+2026-11-29 14:14:30 | INFO | 192.168.1.72 | fatima | Software update installed
+2026-11-29 14:15:22 | INFO | 192.168.1.207 | kamran | Print job submitted
+2026-11-29 14:17:47 | INFO | 192.168.1.203 | fatima | Backup job completed
+2026-11-29 14:21:34 | INFO | 192.168.1.207 | omar | User logout
+2026-11-29 14:26:15 | INFO | 192.168.1.85 | hina | Document uploaded to share
+2026-11-29 14:32:34 | INFO | 192.168.1.19 | chen | VPN session established
+2026-11-29 14:38:57 | INFO | 192.168.1.130 | omar | User logout
+2026-11-29 14:48:57 | INFO | 192.168.1.165 | danish | Document uploaded to share
+2026-11-29 14:49:47 | INFO | 192.168.1.120 | george | Calendar event created
+2026-11-29 14:50:34 | INFO | 192.168.1.133 | danish | Report generated
+2026-11-29 14:52:52 | INFO | 192.168.1.20 | danish | File access granted
+2026-11-29 14:53:41 | INFO | 192.168.1.203 | julia | Email sent
+2026-11-29 14:54:59 | INFO | 192.168.1.50 | nadia | Report generated
+2026-11-29 15:00:40 | INFO | 192.168.1.50 | danish | User logout
+2026-11-29 15:01:08 | INFO | 192.168.1.207 | erin | Database query executed
+2026-11-29 15:01:28 | INFO | 192.168.1.135 | maria | Report generated
+2026-11-29 15:02:36 | INFO | 192.168.1.104 | hina | Print job submitted
+2026-11-29 15:06:55 | INFO | 192.168.1.139 | erin | Email sent
+2026-11-29 15:12:00 | INFO | 192.168.1.71 | fatima | User login successful
+2026-11-29 15:16:27 | INFO | 192.168.1.30 | imran | Backup job completed
+2026-11-29 15:16:59 | INFO | 192.168.1.173 | omar | User logout
+2026-11-29 15:18:38 | INFO | 192.168.1.166 | hina | Report generated
+2026-11-29 15:22:52 | INFO | 192.168.1.176 | george | Report generated
+2026-11-29 15:24:51 | INFO | 192.168.1.164 | alice | Backup job completed
+2026-11-29 15:25:23 | INFO | 192.168.1.153 | alice | Password changed successfully
+2026-11-29 15:27:58 | INFO | 192.168.1.55 | imran | Calendar event created
+2026-11-29 15:37:11 | INFO | 192.168.1.43 | hina | API request processed
+2026-11-29 15:44:59 | INFO | 192.168.1.80 | danish | Scheduled malware scan completed - no threats found
+2026-11-29 15:48:39 | INFO | 192.168.1.245 | george | File access granted
+2026-11-29 15:50:07 | INFO | 192.168.1.207 | omar | Session timeout - user logged out
+2026-11-29 15:53:30 | INFO | 192.168.1.21 | omar | Password changed successfully
+2026-11-29 15:59:54 | INFO | 192.168.1.113 | imran | User logout
+2026-11-29 16:02:04 | INFO | 192.168.1.136 | hina | Calendar event created
+2026-11-29 16:04:46 | INFO | 192.168.1.51 | erin | Session timeout - user logged out
+2026-11-29 16:06:02 | INFO | 192.168.1.236 | nadia | Document uploaded to share
+2026-11-29 16:15:25 | INFO | 192.168.1.78 | maria | Document uploaded to share
+2026-11-29 16:24:06 | INFO | 192.168.1.181 | laila | File access granted
+2026-11-29 16:29:13 | INFO | 192.168.1.47 | nadia | Calendar event created
+2026-11-29 16:31:06 | INFO | 192.168.1.156 | fatima | User logout
+2026-11-29 16:40:25 | INFO | 192.168.1.150 | nadia | Backup job completed
+2026-11-29 16:41:07 | INFO | 192.168.1.36 | george | File access granted
+2026-11-29 16:42:43 | INFO | 192.168.1.99 | nadia | User logout
+2026-11-29 16:44:26 | INFO | 192.168.1.14 | danish | Email sent
+2026-11-29 16:49:27 | INFO | 192.168.1.28 | kamran | VPN session established
+2026-11-29 16:59:07 | INFO | 192.168.1.126 | hina | Email sent
+2026-11-29 16:59:34 | INFO | 192.168.1.77 | bilal | File access granted
+2026-11-29 17:06:12 | INFO | 192.168.1.128 | kamran | Report generated
+2026-11-29 18:55:43 | INFO | 192.168.1.106 | nadia | API request processed
+2026-11-29 19:10:22 | INFO | 192.168.1.61 | maria | Calendar event created
+2026-11-29 19:47:35 | INFO | 192.168.1.101 | danish | Software update installed
+2026-11-30 00:05:19 | WARNING | 10.0.0.66 | hina | Unauthorized sudo command
+2026-11-30 00:38:44 | WARNING | 203.0.113.77 | guest | Unauthorized sudo command
+2026-11-30 01:07:10 | INFO | 192.168.1.135 | fatima | API request processed
+2026-11-30 03:12:32 | WARNING | 10.0.0.37 | root | Outbound connection to known C2 address
+2026-11-30 03:17:47 | WARNING | 10.0.0.13 | test | Outbound connection to known C2 address
+2026-11-30 07:13:09 | INFO | 192.168.1.48 | danish | Document uploaded to share
+2026-11-30 07:15:23 | INFO | 192.168.1.137 | kamran | Database query executed
+2026-11-30 08:24:48 | INFO | 192.168.1.35 | bilal | Print job submitted
+2026-11-30 08:27:02 | INFO | 192.168.1.103 | imran | Password changed successfully
+2026-11-30 08:52:27 | INFO | 192.168.1.105 | kamran | Password changed successfully
+2026-11-30 09:06:58 | INFO | 192.168.1.37 | alice | Document uploaded to share
+2026-11-30 09:10:57 | INFO | 192.168.1.76 | bilal | Email sent
+2026-11-30 09:21:58 | INFO | 192.168.1.203 | chen | Software update installed
+2026-11-30 09:22:24 | INFO | 192.168.1.242 | maria | VPN session established
+2026-11-30 09:23:19 | INFO | 192.168.1.22 | chen | VPN session established
+2026-11-30 09:24:51 | INFO | 192.168.1.227 | bilal | Backup job completed
+2026-11-30 09:26:47 | INFO | 192.168.1.165 | laila | API request processed
+2026-11-30 09:31:59 | INFO | 192.168.1.130 | imran | Software update installed
+2026-11-30 09:40:08 | INFO | 192.168.1.78 | chen | User logout
+2026-11-30 09:41:07 | INFO | 192.168.1.203 | danish | File access granted
+2026-11-30 09:44:30 | INFO | 192.168.1.179 | chen | Print job submitted
+2026-11-30 09:50:03 | INFO | 192.168.1.64 | kamran | Calendar event created
+2026-11-30 09:53:03 | INFO | 192.168.1.170 | kamran | API request processed
+2026-11-30 09:59:43 | INFO | 192.168.1.214 | chen | Calendar event created
+2026-11-30 09:59:52 | INFO | 192.168.1.170 | chen | File access granted
+2026-11-30 10:06:19 | INFO | 192.168.1.25 | nadia | User login successful
+2026-11-30 10:20:39 | INFO | 192.168.1.36 | chen | Database query executed
+2026-11-30 10:22:13 | INFO | 192.168.1.248 | george | User login successful
+2026-11-30 10:23:33 | INFO | 192.168.1.55 | laila | Password changed successfully
+2026-11-30 10:24:18 | INFO | 192.168.1.130 | maria | User logout
+2026-11-30 10:27:22 | INFO | 192.168.1.46 | nadia | User login successful
+2026-11-30 10:28:49 | INFO | 192.168.1.28 | maria | VPN session established
+2026-11-30 10:30:24 | INFO | 192.168.1.122 | alice | Backup job completed
+2026-11-30 10:30:49 | INFO | 192.168.1.134 | hina | Password changed successfully
+2026-11-30 10:34:17 | INFO | 192.168.1.192 | hina | API request processed
+2026-11-30 10:39:58 | INFO | 192.168.1.240 | fatima | Calendar event created
+2026-11-30 10:44:36 | INFO | 192.168.1.199 | hina | Database query executed
+2026-11-30 10:44:38 | INFO | 192.168.1.147 | hina | Database query executed
+2026-11-30 10:49:51 | INFO | 192.168.1.89 | george | Backup job completed
+2026-11-30 10:50:08 | INFO | 192.168.1.190 | george | Email sent
+2026-11-30 10:50:56 | INFO | 192.168.1.90 | george | Email sent
+2026-11-30 11:01:44 | INFO | 192.168.1.178 | danish | User login successful
+2026-11-30 11:13:31 | INFO | 192.168.1.246 | george | User logout
+2026-11-30 11:15:08 | INFO | 192.168.1.203 | julia | Calendar event created
+2026-11-30 11:17:50 | INFO | 192.168.1.216 | erin | Print job submitted
+2026-11-30 11:21:15 | INFO | 192.168.1.109 | hina | Password changed successfully
+2026-11-30 11:24:27 | INFO | 192.168.1.21 | laila | Software update installed
+2026-11-30 11:29:00 | INFO | 192.168.1.217 | bilal | Database query executed
+2026-11-30 11:36:31 | INFO | 192.168.1.74 | chen | Calendar event created
+2026-11-30 11:37:05 | INFO | 192.168.1.149 | chen | Calendar event created
+2026-11-30 11:44:48 | INFO | 192.168.1.46 | kamran | API request processed
+2026-11-30 11:45:12 | INFO | 192.168.1.216 | kamran | Print job submitted
+2026-11-30 11:45:56 | INFO | 192.168.1.73 | bilal | User logout
+2026-11-30 11:49:54 | INFO | 192.168.1.139 | george | Backup job completed
+2026-11-30 12:15:24 | INFO | 192.168.1.184 | danish | Database query executed
+2026-11-30 12:19:46 | INFO | 192.168.1.60 | hina | Email sent
+2026-11-30 12:20:48 | INFO | 192.168.1.75 | maria | File access granted
+2026-11-30 12:23:44 | INFO | 192.168.1.127 | julia | Password changed successfully
+2026-11-30 12:24:12 | INFO | 192.168.1.24 | imran | Session timeout - user logged out
+2026-11-30 12:28:33 | INFO | 192.168.1.145 | george | Document uploaded to share
+2026-11-30 12:30:23 | INFO | 192.168.1.84 | george | User login successful
+2026-11-30 12:34:28 | INFO | 192.168.1.46 | julia | VPN session established
+2026-11-30 12:37:17 | INFO | 192.168.1.85 | hina | Email sent
+2026-11-30 12:41:46 | INFO | 192.168.1.126 | bilal | Report generated
+2026-11-30 12:43:26 | INFO | 192.168.1.137 | chen | Calendar event created
+2026-11-30 12:45:10 | INFO | 192.168.1.55 | laila | User login successful
+2026-11-30 12:45:24 | INFO | 192.168.1.189 | omar | Print job submitted
+2026-11-30 12:46:36 | INFO | 192.168.1.249 | maria | Email sent
+2026-11-30 13:01:24 | INFO | 192.168.1.23 | danish | Software update installed
+2026-11-30 13:01:58 | INFO | 192.168.1.67 | omar | Session timeout - user logged out
+2026-11-30 13:06:36 | INFO | 192.168.1.68 | george | API request processed
+2026-11-30 13:08:11 | INFO | 192.168.1.153 | maria | Email sent
+2026-11-30 13:09:19 | INFO | 192.168.1.119 | danish | User login successful
+2026-11-30 13:09:36 | INFO | 192.168.1.210 | danish | Session timeout - user logged out
+2026-11-30 13:20:00 | INFO | 192.168.1.192 | hina | Calendar event created
+2026-11-30 13:24:39 | INFO | 192.168.1.71 | erin | Calendar event created
+2026-11-30 13:26:04 | INFO | 192.168.1.91 | chen | Calendar event created
+2026-11-30 13:35:40 | INFO | 192.168.1.222 | omar | Password changed successfully
+2026-11-30 13:37:37 | INFO | 192.168.1.245 | omar | Software update installed
+2026-11-30 13:38:47 | INFO | 192.168.1.39 | imran | Calendar event created
+2026-11-30 13:46:59 | INFO | 192.168.1.145 | laila | VPN session established
+2026-11-30 13:47:25 | INFO | 192.168.1.103 | bilal | Session timeout - user logged out
+2026-11-30 13:54:09 | WARNING | 10.0.0.13 | admin | Outbound connection to known C2 address
+2026-11-30 13:55:13 | INFO | 192.168.1.108 | maria | Email sent
+2026-11-30 14:00:33 | INFO | 192.168.1.50 | george | API request processed
+2026-11-30 14:00:43 | INFO | 192.168.1.185 | fatima | Calendar event created
+2026-11-30 14:06:21 | INFO | 192.168.1.219 | julia | Software update installed
+2026-11-30 14:06:44 | INFO | 192.168.1.91 | danish | User logout
+2026-11-30 14:06:51 | INFO | 192.168.1.67 | laila | Session timeout - user logged out
+2026-11-30 14:06:56 | INFO | 192.168.1.79 | chen | Backup job completed
+2026-11-30 14:14:24 | INFO | 192.168.1.132 | alice | Password changed successfully
+2026-11-30 14:16:28 | INFO | 192.168.1.184 | omar | VPN session established
+2026-11-30 14:20:38 | INFO | 192.168.1.205 | kamran | User login successful
+2026-11-30 14:21:00 | INFO | 192.168.1.206 | chen | File access granted
+2026-11-30 14:25:43 | INFO | 192.168.1.108 | george | User logout
+2026-11-30 14:34:43 | INFO | 192.168.1.12 | kamran | User login successful
+2026-11-30 14:35:47 | INFO | 192.168.1.80 | kamran | Password changed successfully
+2026-11-30 14:46:16 | INFO | 192.168.1.86 | kamran | File access granted
+2026-11-30 14:48:31 | INFO | 192.168.1.31 | bilal | API request processed
+2026-11-30 14:50:03 | INFO | 192.168.1.38 | erin | Email sent
+2026-11-30 14:52:04 | INFO | 192.168.1.228 | bilal | Session timeout - user logged out
+2026-11-30 14:53:27 | INFO | 192.168.1.94 | fatima | File access granted
+2026-11-30 14:53:51 | INFO | 192.168.1.12 | imran | Email sent
+2026-11-30 14:58:59 | INFO | 192.168.1.27 | chen | Password changed successfully
+2026-11-30 14:59:08 | INFO | 192.168.1.152 | chen | API request processed
+2026-11-30 14:59:49 | INFO | 192.168.1.82 | imran | User logout
+2026-11-30 15:00:24 | INFO | 192.168.1.231 | chen | VPN session established
+2026-11-30 15:01:01 | INFO | 192.168.1.16 | chen | Session timeout - user logged out
+2026-11-30 15:03:00 | INFO | 192.168.1.52 | kamran | Email sent
+2026-11-30 15:08:17 | INFO | 192.168.1.146 | george | Session timeout - user logged out
+2026-11-30 15:08:18 | INFO | 192.168.1.226 | maria | Password changed successfully
+2026-11-30 15:10:26 | INFO | 192.168.1.122 | hina | Print job submitted
+2026-11-30 15:13:45 | WARNING | 10.0.0.37 | root | Account lockout triggered
+2026-11-30 15:14:19 | INFO | 192.168.1.223 | bilal | Password changed successfully
+2026-11-30 15:14:28 | INFO | 192.168.1.149 | omar | Email sent
+2026-11-30 15:14:42 | INFO | 192.168.1.135 | laila | User logout
+2026-11-30 15:18:26 | INFO | 192.168.1.22 | omar | Calendar event created
+2026-11-30 15:20:16 | INFO | 192.168.1.114 | chen | Password changed successfully
+2026-11-30 15:23:16 | INFO | 192.168.1.31 | kamran | Password changed successfully
+2026-11-30 15:27:30 | INFO | 192.168.1.189 | kamran | API request processed
+2026-11-30 15:35:09 | INFO | 192.168.1.35 | omar | Backup job completed
+2026-11-30 15:35:34 | INFO | 192.168.1.153 | danish | Calendar event created
+2026-11-30 15:38:17 | INFO | 192.168.1.117 | fatima | Calendar event created
+2026-11-30 15:44:26 | INFO | 192.168.1.112 | hina | User login successful
+2026-11-30 15:49:39 | INFO | 192.168.1.115 | omar | Software update installed
+2026-11-30 16:00:24 | INFO | 192.168.1.188 | alice | Print job submitted
+2026-11-30 16:02:11 | INFO | 192.168.1.47 | erin | Software update installed
+2026-11-30 16:08:21 | INFO | 192.168.1.62 | maria | Report generated
+2026-11-30 16:11:38 | INFO | 192.168.1.16 | fatima | VPN session established
+2026-11-30 16:14:50 | INFO | 192.168.1.37 | alice | Password changed successfully
+2026-11-30 16:20:05 | INFO | 192.168.1.50 | laila | Scheduled malware scan completed - no threats found
+2026-11-30 16:23:27 | INFO | 192.168.1.14 | danish | Password changed successfully
+2026-11-30 16:26:44 | INFO | 192.168.1.22 | maria | Calendar event created
+2026-11-30 16:28:59 | INFO | 192.168.1.112 | hina | User logout
+2026-11-30 16:33:53 | INFO | 192.168.1.204 | laila | File access granted
+2026-11-30 16:44:34 | INFO | 192.168.1.214 | george | VPN session established
+2026-11-30 16:48:19 | INFO | 192.168.1.46 | maria | Backup job completed
+2026-11-30 16:48:42 | INFO | 192.168.1.204 | alice | Calendar event created
+2026-11-30 16:50:36 | INFO | 192.168.1.157 | danish | Email sent
+2026-11-30 16:56:16 | INFO | 192.168.1.171 | alice | Backup job completed
+2026-11-30 16:56:32 | INFO | 192.168.1.123 | chen | User logout
+2026-11-30 16:56:37 | INFO | 192.168.1.156 | erin | User login successful
+2026-11-30 16:58:42 | INFO | 192.168.1.75 | maria | Calendar event created
+2026-11-30 16:59:20 | INFO | 192.168.1.151 | laila | Software update installed
+2026-11-30 17:47:48 | INFO | 192.168.1.235 | nadia | Password changed successfully
+2026-11-30 18:20:35 | INFO | 192.168.1.232 | fatima | Backup job completed
+2026-11-30 19:23:44 | INFO | 192.168.1.175 | kamran | User logout
+2026-11-30 22:16:58 | INFO | 192.168.1.228 | hina | Password changed successfully
+2026-12-01 01:53:54 | WARNING | 10.0.0.37 | guest | Command injection in web form
+2026-12-01 03:03:08 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:03:14 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:03:19 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:03:22 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:03:24 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:03:44 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:03:58 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:04:17 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:04:36 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:04:40 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:04:51 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:04:59 | WARNING | 10.0.0.66 | admin | Multiple failed login attempts
+2026-12-01 03:29:58 | WARNING | 10.0.0.37 | root | Unauthorized file access attempt
+2026-12-01 04:59:09 | WARNING | 10.0.0.50 | test | Account lockout triggered

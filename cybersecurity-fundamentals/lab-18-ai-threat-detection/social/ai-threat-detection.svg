@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627" role="img" aria-labelledby="t d">
+  <title id="t">AI Threat Detection: Statistics, Rules and Machine Learning on One Security Log</title>
+  <desc id="d">Three detection methods compared on the same log: statistical outliers found both brute-force bursts, a real-time monitor raised graded alerts, and Isolation Forest and Random Forest models were tested on an unseen log. The lesson: the model learned when attacks happen, not what they are, until it got more varied examples.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#121b30"/>
+    </linearGradient>
+    <pattern id="grid" x="8" y="8" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1a2742" stroke-width="1"/>
+    </pattern>
+    <style>
+      .h    { font: 700 42px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #f1f5f9; }
+      .sub  { font: 400 20px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .tag  { font: 700 13px 'DejaVu Sans Mono', Consolas, monospace; letter-spacing: 2px; }
+      .ct   { font: 700 24px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .p    { font: 400 15px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #cbd5e1; }
+      .big  { font: 700 34px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; }
+      .cap  { font: 400 14px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .mono { font: 400 13px 'DejaVu Sans Mono', Consolas, monospace; fill: #e2e8f0; }
+      .les  { font: 700 19px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #fde68a; }
+      .lp   { font: 400 16px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #e2e8f0; }
+      .foot { font: 400 15px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #64748b; }
+    </style>
+  </defs>
+
+  <!-- full-bleed background: no edge bands -->
+  <rect x="0" y="0" width="1200" height="627" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="627" fill="url(#grid)" opacity="0.6"/>
+
+  <text x="60" y="78" class="h">Three ways to catch an attacker in a log</text>
+  <text x="60" y="114" class="sub">Statistics, real-time rules and machine learning on the same 1,050 lines, side by side</text>
+
+  <!-- card 1: statistics -->
+  <g transform="translate(60,146)">
+    <rect width="345" height="268" rx="14" fill="#0f1a2e" stroke="#22406b" stroke-width="1.5"/>
+    <rect width="345" height="5" rx="2" fill="#38bdf8"/>
+    <text x="24" y="40" class="tag" fill="#38bdf8">01 · STATISTICS</text>
+    <text x="24" y="74" class="ct">Outliers &amp; thresholds</text>
+    <text x="24" y="104" class="p">Failed logins per user, IPs above</text>
+    <text x="24" y="125" class="p">mean + 2 std, after-hours accounts</text>
+    <text x="24" y="182" class="big" fill="#38bdf8">2 of 2</text>
+    <text x="24" y="206" class="cap">brute-force bursts found,</text>
+    <text x="24" y="226" class="cap">zero false positives</text>
+    <text x="24" y="252" class="mono">admin 12 · root 7 failed</text>
+  </g>
+
+  <!-- card 2: real-time -->
+  <g transform="translate(427,146)">
+    <rect width="345" height="268" rx="14" fill="#0f1a2e" stroke="#4a2d6b" stroke-width="1.5"/>
+    <rect width="345" height="5" rx="2" fill="#c084fc"/>
+    <text x="24" y="40" class="tag" fill="#c084fc">02 · REAL-TIME RULES</text>
+    <text x="24" y="74" class="ct">Live log monitor</text>
+    <text x="24" y="104" class="p">Reads only new lines, graded</text>
+    <text x="24" y="125" class="p">LOW / MEDIUM / HIGH alerts</text>
+    <text x="24" y="182" class="big" fill="#c084fc">&#8804; 3 s</text>
+    <text x="24" y="206" class="cap">from log line to alert, with a</text>
+    <text x="24" y="226" class="cap">repeat-offender escalation</text>
+    <text x="24" y="252" class="mono">[HIGH] REPEAT 10.0.0.50</text>
+  </g>
+
+  <!-- card 3: ML -->
+  <g transform="translate(794,146)">
+    <rect width="346" height="268" rx="14" fill="#0f1a2e" stroke="#1f5a4a" stroke-width="1.5"/>
+    <rect width="346" height="5" rx="2" fill="#34d399"/>
+    <text x="24" y="40" class="tag" fill="#34d399">03 · MACHINE LEARNING</text>
+    <text x="24" y="74" class="ct">Two forests</text>
+    <text x="24" y="104" class="p">Isolation Forest (no labels) and</text>
+    <text x="24" y="125" class="p">Random Forest, on an unseen log</text>
+    <text x="24" y="182" class="big" fill="#34d399">47 / 50</text>
+    <text x="24" y="206" class="cap">threats flagged with no labels,</text>
+    <text x="24" y="226" class="cap">but 59 false alarms with them</text>
+    <text x="24" y="252" class="mono">RF recall 0.80 · IF 0.94</text>
+  </g>
+
+  <!-- lesson strip -->
+  <g transform="translate(60,436)">
+    <rect width="1080" height="112" rx="14" fill="#1c1a12" stroke="#5c4a1a" stroke-width="1.5"/>
+    <text x="28" y="40" class="les">The model learned WHEN, not WHAT.</text>
+    <text x="28" y="70" class="lp">Most attacks in the data came at night, so a daytime SQL injection looked "normal".</text>
+    <text x="28" y="96" class="lp">Four times more, varied examples: recall on the unseen log went from 0.80 to 0.98.</text>
+  </g>
+
+  <text x="60" y="592" class="foot">Irshad Ali · Python, pandas, scikit-learn · 22 tests passing</text>
+  <text x="1140" y="592" class="foot" text-anchor="end">github.com/irshad74696-rgb</text>
+</svg>

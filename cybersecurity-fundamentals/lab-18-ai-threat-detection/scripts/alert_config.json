@@ -1,0 +1,27 @@
+{
+    "console_alerts": true,
+    "alert_threshold": 2,
+    "monitoring_interval": 3,
+    "alert_log_file": "../alerts/threat_alerts.log",
+    "threat_patterns": [
+        "failed login",
+        "unauthorized",
+        "injection",
+        "malware",
+        "scanning",
+        "escalation"
+    ],
+    "severity_levels": {
+        "injection": "HIGH",
+        "malware": "HIGH",
+        "escalation": "HIGH",
+        "unauthorized": "MEDIUM",
+        "scanning": "MEDIUM",
+        "failed login": "LOW"
+    },
+    "default_severity": "LOW",
+    "ignore_patterns": [
+        "scheduled malware scan completed",
+        "vulnerability scanning job finished by it"
+    ]
+}

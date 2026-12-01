@@ -1,0 +1,46 @@
+$ python3 generate_logs.py --normal 4000 --suspicious 200 --seed 5 --output /tmp/big.log
+$ python3 scripts/ml_threat_detector.py --log /tmp/big.log --models-dir /tmp/big-models
+Loaded 4200 entries (200 threats, 4.8%) with 12 features from /tmp/big.log
+
+Isolation Forest (unsupervised, contamination=0.1) on all 4200 entries:
+  flagged 420 as anomalies; 183 of 200 real threats among them (precision 0.436, recall 0.915)
+
+Random Forest on the held-out 30% (1260 entries, 60 threats):
+              precision    recall  f1-score   support
+
+      normal      0.999     0.989     0.994      1200
+      threat      0.819     0.983     0.894        60
+
+    accuracy                          0.989      1260
+   macro avg      0.909     0.986     0.944      1260
+weighted avg      0.991     0.989     0.989      1260
+
+Confusion matrix: 59 true threats caught, 1 missed, 13 false alarms, 1187 correct normals
+
+Top 10 features (Random Forest importance):
+  activity_length    0.419  #####################
+  hour               0.195  ##########
+  is_business_hours  0.159  ########
+  has_unauthorized   0.063  ###
+
+$ python3 scripts/model_evaluator.py --models-dir /tmp/big-models
+Evaluation on logs/test_system.log (1050 entries, 50 threats)
+
+model              accuracy precision  recall     F1  caught  missed false alarms
+---------------------------------------------------------------------------------
+Random Forest         0.980     0.710   0.980  0.824      49       1           20
+Isolation Forest      0.943     0.451   0.920  0.605      46       4           56
+Either flags it       0.935     0.422   0.980  0.590      49       1           67
+Both agree            0.988     0.836   0.920  0.876      46       4            9
+
+Single-entry predictions:
+2026-12-01 10:14:02 | INFO | 192.168.1.40 | alice | User login successful
+  Random Forest: normal  (threat probability 0.00)   Isolation Forest: normal  (score +0.131)   -> NORMAL
+2026-12-01 02:47:31 | WARNING | 10.0.0.66 | admin | Privilege escalation attempt
+  Random Forest: threat  (threat probability 0.97)   Isolation Forest: anomaly (score -0.084)   -> THREAT (both models agree)
+2026-12-01 11:05:10 | WARNING | 192.168.1.100 | testuser | SQL injection attempt detected
+  Random Forest: threat  (threat probability 0.94)   Isolation Forest: anomaly (score -0.001)   -> THREAT (both models agree)
+2026-12-01 14:30:00 | INFO | 192.168.1.12 | omar | Scheduled malware scan completed - no threats found
+  Random Forest: normal  (threat probability 0.47)   Isolation Forest: anomaly (score -0.044)   -> REVIEW (one model flags it)
+2026-12-01 03:15:09 | INFO | 192.168.1.77 | laila | Report generated
+  Random Forest: normal  (threat probability 0.06)   Isolation Forest: anomaly (score -0.046)   -> REVIEW (one model flags it)
