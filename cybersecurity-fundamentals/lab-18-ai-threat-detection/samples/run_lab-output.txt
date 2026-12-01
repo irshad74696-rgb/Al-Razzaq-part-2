@@ -1,0 +1,106 @@
+
+==== 1. Generate logs (training seed 42, test seed 2026) ====
+Wrote 1050 entries (1000 normal, 50 suspicious) to logs/system.log
+Wrote 1050 entries (1000 normal, 50 suspicious) to logs/test_system.log
+
+==== 2. Statistical anomaly detection ====
+================================================================
+SECURITY LOG ANALYSIS  logs/system.log
+================================================================
+Entries: 1050   WARNING: 50   Users: 20   IPs: 246
+Period:  2026-11-24 07:02:46  to  2026-12-01 04:59:09
+
+[1] Failed logins (more than 5 per user)
+    ALERT  admin         12 failed attempts
+    ALERT  root           7 failed attempts
+
+[2] Busy IPs (requests > mean 4.27 + 2 x std 2.09 = 8.44)
+    ALERT  10.0.0.66        15 requests
+    ALERT  192.168.1.39     11 requests
+    ALERT  203.0.113.45     10 requests
+    ALERT  192.168.1.105     9 requests
+
+[3] After-hours users (outside 09:00-16:59, at least 2 events and 30% of their activity)
+    ALERT  admin         13 of  14 events after hours (93%)
+    ALERT  root          12 of  16 events after hours (75%)
+    ALERT  guest          8 of   9 events after hours (89%)
+    ALERT  test           4 of   5 events after hours (80%)
+
+[4] Suspicious keywords (injection, malware, unauthorized, escalation, scanning)
+    22 matches: 16 WARNING, 6 INFO (INFO matches are likely false positives)
+    malware          7
+    unauthorized     7
+    scanning         4
+    escalation       2
+    injection        2
+================================================================
+JSON report written to alerts/analysis_report.json
+
+==== 3. Real-time monitor (8 second demo) ====
+Monitoring logs/system.log every 3s (alerts -> alerts/threat_alerts.log). Press Ctrl+C to stop.
+ALERT [2026-12-01 20:47:25] [HIGH  ] pattern=injection ip=192.168.1.100 user=testuser | 2026-12-01 20:47:24 | WARNING | 192.168.1.100 | testuser | SQL injection attempt detected
+ALERT [2026-12-01 20:47:25] [HIGH  ] pattern=malware ip=10.0.0.50 user=admin | 2026-12-01 20:47:24 | WARNING | 10.0.0.50 | admin | Malware signature detected
+ALERT [2026-12-01 20:47:25] [MEDIUM] pattern=unauthorized ip=10.0.0.50 user=admin | 2026-12-01 20:47:24 | WARNING | 10.0.0.50 | admin | Unauthorized file access attempt
+ALERT [2026-12-01 20:47:25] [HIGH  ] pattern=REPEAT ip=10.0.0.50 user=admin | 2 threat events from 10.0.0.50 (threshold 2)
+Stopped. 3 new line(s) checked, 4 alert(s) raised.
+--- alerts/threat_alerts.log
+[2026-12-01 20:47:25] [HIGH  ] pattern=injection ip=192.168.1.100 user=testuser | 2026-12-01 20:47:24 | WARNING | 192.168.1.100 | testuser | SQL injection attempt detected
+[2026-12-01 20:47:25] [HIGH  ] pattern=malware ip=10.0.0.50 user=admin | 2026-12-01 20:47:24 | WARNING | 10.0.0.50 | admin | Malware signature detected
+[2026-12-01 20:47:25] [MEDIUM] pattern=unauthorized ip=10.0.0.50 user=admin | 2026-12-01 20:47:24 | WARNING | 10.0.0.50 | admin | Unauthorized file access attempt
+[2026-12-01 20:47:25] [HIGH  ] pattern=REPEAT ip=10.0.0.50 user=admin | 2 threat events from 10.0.0.50 (threshold 2)
+
+==== 4. Train Isolation Forest and Random Forest ====
+Loaded 1050 entries (50 threats, 4.8%) with 12 features from logs/system.log
+
+Isolation Forest (unsupervised, contamination=0.1) on all 1050 entries:
+  flagged 105 as anomalies; 47 of 50 real threats among them (precision 0.448, recall 0.94)
+
+Random Forest on the held-out 30% (315 entries, 15 threats):
+              precision    recall  f1-score   support
+
+      normal      0.987     0.980     0.983       300
+      threat      0.647     0.733     0.688        15
+
+    accuracy                          0.968       315
+   macro avg      0.817     0.857     0.835       315
+weighted avg      0.970     0.968     0.969       315
+
+Confusion matrix: 11 true threats caught, 4 missed, 6 false alarms, 294 correct normals
+
+Top 10 features (Random Forest importance):
+  hour               0.333  #################
+  activity_length    0.264  #############
+  is_business_hours  0.164  ########
+  has_malware        0.049  ##
+  has_failed         0.045  ##
+  is_private_ip      0.041  ##
+  day_of_week        0.035  ##
+  has_unauthorized   0.032  ##
+  has_injection      0.024  #
+  is_weekend         0.012  #
+
+saved isolation_forest  models/isolation_forest.pkl
+saved random_forest     models/random_forest.pkl
+saved feature_names     models/feature_names.pkl
+
+==== 5. Evaluate on the unseen test log ====
+Evaluation on logs/test_system.log (1050 entries, 50 threats)
+
+model              accuracy precision  recall     F1  caught  missed false alarms
+---------------------------------------------------------------------------------
+Random Forest         0.982     0.816   0.800  0.808      40      10            9
+Isolation Forest      0.941     0.443   0.940  0.603      47       3           59
+Either flags it       0.940     0.439   0.940  0.599      47       3           60
+Both agree            0.983     0.833   0.800  0.816      40      10            8
+
+Single-entry predictions:
+2026-12-01 10:14:02 | INFO | 192.168.1.40 | alice | User login successful
+  Random Forest: normal  (threat probability 0.00)   Isolation Forest: normal  (score +0.140)   -> NORMAL
+2026-12-01 02:47:31 | WARNING | 10.0.0.66 | admin | Privilege escalation attempt
+  Random Forest: threat  (threat probability 0.88)   Isolation Forest: anomaly (score -0.077)   -> THREAT (both models agree)
+2026-12-01 11:05:10 | WARNING | 192.168.1.100 | testuser | SQL injection attempt detected
+  Random Forest: normal  (threat probability 0.38)   Isolation Forest: normal  (score +0.049)   -> NORMAL
+2026-12-01 14:30:00 | INFO | 192.168.1.12 | omar | Scheduled malware scan completed - no threats found
+  Random Forest: threat  (threat probability 0.77)   Isolation Forest: anomaly (score -0.121)   -> THREAT (both models agree)
+2026-12-01 03:15:09 | INFO | 192.168.1.77 | laila | Report generated
+  Random Forest: normal  (threat probability 0.29)   Isolation Forest: anomaly (score -0.041)   -> REVIEW (one model flags it)

@@ -1,0 +1,4 @@
+[2026-12-01 20:47:25] [HIGH  ] pattern=injection ip=192.168.1.100 user=testuser | 2026-12-01 20:47:24 | WARNING | 192.168.1.100 | testuser | SQL injection attempt detected
+[2026-12-01 20:47:25] [HIGH  ] pattern=malware ip=10.0.0.50 user=admin | 2026-12-01 20:47:24 | WARNING | 10.0.0.50 | admin | Malware signature detected
+[2026-12-01 20:47:25] [MEDIUM] pattern=unauthorized ip=10.0.0.50 user=admin | 2026-12-01 20:47:24 | WARNING | 10.0.0.50 | admin | Unauthorized file access attempt
+[2026-12-01 20:47:25] [HIGH  ] pattern=REPEAT ip=10.0.0.50 user=admin | 2 threat events from 10.0.0.50 (threshold 2)

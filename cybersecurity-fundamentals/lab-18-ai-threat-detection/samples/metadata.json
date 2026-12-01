@@ -1,0 +1,31 @@
+{
+  "trained_on": "logs/system.log",
+  "features": [
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "is_business_hours",
+    "is_private_ip",
+    "activity_length",
+    "has_failed",
+    "has_unauthorized",
+    "has_injection",
+    "has_malware",
+    "has_scanning",
+    "has_escalation"
+  ],
+  "entries": 1050,
+  "threats": 50,
+  "isolation_forest": {
+    "flagged": 105,
+    "threats": 50,
+    "threats_caught": 47,
+    "precision": 0.448,
+    "recall": 0.94
+  },
+  "random_forest_test": {
+    "precision": 0.647,
+    "recall": 0.733,
+    "f1-score": 0.688
+  }
+}
