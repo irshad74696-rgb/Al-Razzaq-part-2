@@ -1,0 +1,39 @@
+# Security automation schedule. Install it in ROOT's crontab, because every
+# job here runs apt or reads /var/log/auth.log:
+#
+#   sudo crontab -e        # paste the lines below, with LAB changed to your path
+#   sudo crontab -l        # check
+#
+# Times are the machine's local time (Asia/Karachi on my laptop). A laptop that
+# is off at 02:00 simply misses that run; cron does not catch up. If that
+# matters, use a systemd timer with Persistent=true instead (see the README).
+#
+# Why these choices:
+#  * Absolute paths everywhere: cron's PATH is only /usr/bin:/bin.
+#  * Output appended to a file: otherwise cron tries to email it, and with no
+#    mail server installed it is silently thrown away.
+#  * Security updates run DAILY, the full upgrade WEEKLY. The lab ran both
+#    daily, one hour apart, which makes the 3 AM job a no-op: the 2 AM full
+#    upgrade has already installed every security fix.
+#  * The two Bash scripts share a lock file, so they never run apt together.
+#  * The Python jobs use the venv's interpreter (needed for psutil on Ubuntu 23.04+).
+
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+LAB=/home/irshadali/Al-Razzaq-part-2/cybersecurity-fundamentals/lab-19-security-automation-patch-management
+PY=/home/irshadali/secauto-venv/bin/python
+
+# Security updates only, every day at 03:00
+0 3 * * *  $LAB/scripts/security-update.sh >> /var/log/security-automation-cron.log 2>&1
+
+# Full upgrade + cleanup, Sundays at 02:00
+0 2 * * 0  $LAB/scripts/system-update.sh >> /var/log/security-automation-cron.log 2>&1
+
+# Security monitor every 6 hours, looking back 6 hours (so no event is reported twice)
+0 */6 * * *  $PY $LAB/scripts/system_monitor.py --hours 6 --output-dir /var/log/security-reports >> /var/log/security-automation-cron.log 2>&1
+
+# Patch manager with snapshot and report, Sundays at 04:00, after the full upgrade
+0 4 * * 0  $PY $LAB/scripts/patch_manager.py --security-only >> /var/log/security-automation-cron.log 2>&1
+
+# Delete monitor reports older than 30 days, daily at 05:00
+0 5 * * *  find /var/log/security-reports -name 'security_report_*.json' -mtime +30 -delete

@@ -1,0 +1,166 @@
+{
+  "timestamp": "2026-12-02T20:05:26",
+  "hostname": "vm",
+  "checks": {
+    "failed_logins": {
+      "total": 30,
+      "by_kind": {
+        "ssh_failed": 24,
+        "ssh_invalid_user": 4,
+        "sudo_failed": 1,
+        "local_failed": 1
+      },
+      "top_ips": [
+        [
+          "203.0.113.45",
+          24
+        ],
+        [
+          "198.51.100.7",
+          4
+        ]
+      ],
+      "top_users": [
+        [
+          "root",
+          12
+        ],
+        [
+          "admin",
+          5
+        ],
+        [
+          "test",
+          2
+        ],
+        [
+          "ubuntu",
+          1
+        ],
+        [
+          "oracle",
+          1
+        ]
+      ],
+      "status": "CRITICAL",
+      "source": "/home/user/repo/cybersecurity-fundamentals/lab-19-security-automation-patch-management/samples/auth-sample.log",
+      "window_hours": 0.0,
+      "message": "30 failed login event(s) in whole log; top source 203.0.113.45 (24)"
+    },
+    "disk_usage": {
+      "status": "CRITICAL",
+      "filesystems": [
+        {
+          "mount": "/",
+          "percent": 3.5,
+          "status": "OK",
+          "total_gb": 270.6,
+          "free_gb": 64.3
+        },
+        {
+          "mount": "/opt/claude-code",
+          "percent": 91.5,
+          "status": "CRITICAL",
+          "total_gb": 0.5,
+          "free_gb": 0.0
+        },
+        {
+          "mount": "/opt/env-runner",
+          "percent": 65.7,
+          "status": "OK",
+          "total_gb": 0.1,
+          "free_gb": 0.0
+        }
+      ],
+      "message": "fullest: /opt/claude-code at 91.5%",
+      "thresholds": {
+        "warning": 80,
+        "critical": 90
+      },
+      "psutil": true
+    },
+    "system_updates": {
+      "status": "WARNING",
+      "upgradable": 87,
+      "security": 71,
+      "security_packages": [
+        "binutils-common",
+        "binutils-x86-64-linux-gnu",
+        "binutils",
+        "bsdutils",
+        "ca-certificates",
+        "git-man",
+        "git",
+        "jq",
+        "libasound2-data",
+        "libasound2t64",
+        "libbinutils",
+        "libblkid-dev",
+        "libblkid1",
+        "libboost-iostreams1.83.0",
+        "libboost-locale1.83.0",
+        "libboost-thread1.83.0",
+        "libctf-nobfd0",
+        "libctf0",
+        "libdebuginfod-common",
+        "libdebuginfod1t64",
+        "libdw1t64",
+        "libelf1t64",
+        "libeot0",
+        "libevent-core-2.1-7t64",
+        "libexpat1-dev",
+        "libexpat1",
+        "libfdisk1",
+        "libgpgme11t64",
+        "libgpgmepp6t64",
+        "libgprofng0",
+        "libgssapi-krb5-2",
+        "libheif-plugin-aomdec",
+        "libheif1",
+        "libicu74",
+        "libjq1",
+        "libk5crypto3",
+        "libkrb5-3",
+        "libkrb5support0",
+        "libmount-dev",
+        "libmount1",
+        "libnghttp2-14",
+        "libpython3.12-dev",
+        "libpython3.12-minimal",
+        "libpython3.12-stdlib",
+        "libpython3.12t64",
+        "libsasl2-2",
+        "libsasl2-modules-db",
+        "libsframe1",
+        "libslang2",
+        "libsmartcols1",
+        "libsndfile1",
+        "libspeex1",
+        "libssh-4",
+        "libssh-gcrypt-4",
+        "libtiff6",
+        "libuuid1",
+        "libxi6",
+        "libxrender-dev",
+        "libxrender1",
+        "linux-libc-dev",
+        "mount",
+        "python3-jwt",
+        "python3-oauthlib",
+        "python3.12-dev",
+        "python3.12-minimal",
+        "python3.12-venv",
+        "python3.12",
+        "tzdata",
+        "util-linux",
+        "uuid-dev",
+        "zip"
+      ],
+      "reboot_required": false,
+      "reboot_packages": [],
+      "lists_refreshed": false,
+      "message": "87 upgradable, 71 security"
+    }
+  },
+  "overall_status": "CRITICAL"
+}

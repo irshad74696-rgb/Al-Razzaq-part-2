@@ -1,0 +1,87 @@
+2026-12-02T08:02:11.810017+05:00 irshadali-OMEN sshd[812]: Accepted publickey for irshadali from 192.168.1.20 port 51522 ssh2: ED25519 SHA256:3qF0exampleKeyFingerprint
+2026-12-02T08:02:11.145354+05:00 irshadali-OMEN sshd[812]: pam_unix(sshd:session): session opened for user irshadali(uid=1000) by irshadali(uid=0)
+2026-12-02T02:14:00.923039+05:00 irshadali-OMEN sshd[4103]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-02T02:14:00.645748+05:00 irshadali-OMEN sshd[4103]: Failed password for root from 203.0.113.45 port 40000 ssh2
+2026-12-02T02:14:00.226551+05:00 irshadali-OMEN sshd[4103]: Connection closed by authenticating user root 203.0.113.45 port 40000 [preauth]
+2026-12-02T02:14:07.636337+05:00 irshadali-OMEN sshd[4106]: Invalid user admin from 203.0.113.45 port 40001
+2026-12-02T02:14:07.309188+05:00 irshadali-OMEN sshd[4106]: Failed password for invalid user admin from 203.0.113.45 port 40001 ssh2
+2026-12-02T02:14:07.512651+05:00 irshadali-OMEN sshd[4106]: Connection closed by authenticating user admin 203.0.113.45 port 40001 [preauth]
+2026-12-02T02:14:14.464032+05:00 irshadali-OMEN sshd[4109]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-02T02:14:14.654905+05:00 irshadali-OMEN sshd[4109]: Failed password for root from 203.0.113.45 port 40002 ssh2
+2026-12-02T02:14:14.403421+05:00 irshadali-OMEN sshd[4109]: Connection closed by authenticating user root 203.0.113.45 port 40002 [preauth]
+2026-12-02T02:14:21.713108+05:00 irshadali-OMEN sshd[4112]: Invalid user ubuntu from 203.0.113.45 port 40003
+2026-12-02T02:14:21.255461+05:00 irshadali-OMEN sshd[4112]: Failed password for invalid user ubuntu from 203.0.113.45 port 40003 ssh2
+2026-12-02T02:14:21.723902+05:00 irshadali-OMEN sshd[4112]: Connection closed by authenticating user ubuntu 203.0.113.45 port 40003 [preauth]
+2026-12-02T02:14:28.373760+05:00 irshadali-OMEN sshd[4115]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-02T02:14:28.212897+05:00 irshadali-OMEN sshd[4115]: Failed password for root from 203.0.113.45 port 40004 ssh2
+2026-12-02T02:14:28.373088+05:00 irshadali-OMEN sshd[4115]: Connection closed by authenticating user root 203.0.113.45 port 40004 [preauth]
+2026-12-02T02:14:35.531873+05:00 irshadali-OMEN sshd[4118]: Invalid user test from 203.0.113.45 port 40005
+2026-12-02T02:14:35.443269+05:00 irshadali-OMEN sshd[4118]: Failed password for invalid user test from 203.0.113.45 port 40005 ssh2
+2026-12-02T02:14:35.380924+05:00 irshadali-OMEN sshd[4118]: Connection closed by authenticating user test 203.0.113.45 port 40005 [preauth]
+2026-12-02T02:14:42.975046+05:00 irshadali-OMEN sshd[4121]: Invalid user oracle from 203.0.113.45 port 40006
+2026-12-02T02:14:42.212872+05:00 irshadali-OMEN sshd[4121]: Failed password for invalid user oracle from 203.0.113.45 port 40006 ssh2
+2026-12-02T02:14:42.910863+05:00 irshadali-OMEN sshd[4121]: Connection closed by authenticating user oracle 203.0.113.45 port 40006 [preauth]
+2026-12-02T02:14:49.441311+05:00 irshadali-OMEN sshd[4124]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-02T02:14:49.426175+05:00 irshadali-OMEN sshd[4124]: Failed password for root from 203.0.113.45 port 40007 ssh2
+2026-12-02T02:14:49.123971+05:00 irshadali-OMEN sshd[4124]: Connection closed by authenticating user root 203.0.113.45 port 40007 [preauth]
+2026-12-02T02:14:56.696891+05:00 irshadali-OMEN sshd[4127]: Invalid user admin from 203.0.113.45 port 40008
+2026-12-02T02:14:56.747604+05:00 irshadali-OMEN sshd[4127]: Failed password for invalid user admin from 203.0.113.45 port 40008 ssh2
+2026-12-02T02:14:56.311425+05:00 irshadali-OMEN sshd[4127]: Connection closed by authenticating user admin 203.0.113.45 port 40008 [preauth]
+2026-12-02T02:15:03.174226+05:00 irshadali-OMEN sshd[4130]: Invalid user postgres from 203.0.113.45 port 40009
+2026-12-02T02:15:03.312391+05:00 irshadali-OMEN sshd[4130]: Failed password for invalid user postgres from 203.0.113.45 port 40009 ssh2
+2026-12-02T02:15:03.219423+05:00 irshadali-OMEN sshd[4130]: Connection closed by authenticating user postgres 203.0.113.45 port 40009 [preauth]
+2026-12-02T02:15:10.668792+05:00 irshadali-OMEN sshd[4133]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-02T02:15:10.577738+05:00 irshadali-OMEN sshd[4133]: Failed password for root from 203.0.113.45 port 40010 ssh2
+2026-12-02T02:15:10.507436+05:00 irshadali-OMEN sshd[4133]: Connection closed by authenticating user root 203.0.113.45 port 40010 [preauth]
+2026-12-02T02:15:17.869099+05:00 irshadali-OMEN sshd[4136]: Invalid user git from 203.0.113.45 port 40011
+2026-12-02T02:15:17.177281+05:00 irshadali-OMEN sshd[4136]: Failed password for invalid user git from 203.0.113.45 port 40011 ssh2
+2026-12-02T02:15:17.942068+05:00 irshadali-OMEN sshd[4136]: Connection closed by authenticating user git 203.0.113.45 port 40011 [preauth]
+2026-12-02T02:15:24.203275+05:00 irshadali-OMEN sshd[4139]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-02T02:15:24.534569+05:00 irshadali-OMEN sshd[4139]: Failed password for root from 203.0.113.45 port 40012 ssh2
+2026-12-02T02:15:24.117618+05:00 irshadali-OMEN sshd[4139]: Connection closed by authenticating user root 203.0.113.45 port 40012 [preauth]
+2026-12-02T02:15:31.204184+05:00 irshadali-OMEN sshd[4142]: Invalid user admin from 203.0.113.45 port 40013
+2026-12-02T02:15:31.707227+05:00 irshadali-OMEN sshd[4142]: Failed password for invalid user admin from 203.0.113.45 port 40013 ssh2
+2026-12-02T02:15:31.863357+05:00 irshadali-OMEN sshd[4142]: Connection closed by authenticating user admin 203.0.113.45 port 40013 [preauth]
+2026-12-02T02:15:38.543736+05:00 irshadali-OMEN sshd[4145]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-02T02:15:38.892370+05:00 irshadali-OMEN sshd[4145]: Failed password for root from 203.0.113.45 port 40014 ssh2
+2026-12-02T02:15:38.994221+05:00 irshadali-OMEN sshd[4145]: Connection closed by authenticating user root 203.0.113.45 port 40014 [preauth]
+2026-12-02T02:15:45.515302+05:00 irshadali-OMEN sshd[4148]: Invalid user pi from 203.0.113.45 port 40015
+2026-12-02T02:15:45.561689+05:00 irshadali-OMEN sshd[4148]: Failed password for invalid user pi from 203.0.113.45 port 40015 ssh2
+2026-12-02T02:15:45.790266+05:00 irshadali-OMEN sshd[4148]: Connection closed by authenticating user pi 203.0.113.45 port 40015 [preauth]
+2026-12-02T02:15:52.413577+05:00 irshadali-OMEN sshd[4151]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-02T02:15:52.698460+05:00 irshadali-OMEN sshd[4151]: Failed password for root from 203.0.113.45 port 40016 ssh2
+2026-12-02T02:15:52.626700+05:00 irshadali-OMEN sshd[4151]: Connection closed by authenticating user root 203.0.113.45 port 40016 [preauth]
+2026-12-02T02:15:59.974309+05:00 irshadali-OMEN sshd[4154]: Invalid user user from 203.0.113.45 port 40017
+2026-12-02T02:15:59.266219+05:00 irshadali-OMEN sshd[4154]: Failed password for invalid user user from 203.0.113.45 port 40017 ssh2
+2026-12-02T02:15:59.930433+05:00 irshadali-OMEN sshd[4154]: Connection closed by authenticating user user 203.0.113.45 port 40017 [preauth]
+2026-12-02T02:16:06.768019+05:00 irshadali-OMEN sshd[4157]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-02T02:16:06.526134+05:00 irshadali-OMEN sshd[4157]: Failed password for root from 203.0.113.45 port 40018 ssh2
+2026-12-02T02:16:06.344151+05:00 irshadali-OMEN sshd[4157]: Connection closed by authenticating user root 203.0.113.45 port 40018 [preauth]
+2026-12-02T02:16:13.912324+05:00 irshadali-OMEN sshd[4160]: Invalid user admin from 203.0.113.45 port 40019
+2026-12-02T02:16:13.671738+05:00 irshadali-OMEN sshd[4160]: Failed password for invalid user admin from 203.0.113.45 port 40019 ssh2
+2026-12-02T02:16:13.704607+05:00 irshadali-OMEN sshd[4160]: Connection closed by authenticating user admin 203.0.113.45 port 40019 [preauth]
+2026-12-02T02:16:20.866904+05:00 irshadali-OMEN sshd[4163]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-02T02:16:20.212950+05:00 irshadali-OMEN sshd[4163]: Failed password for root from 203.0.113.45 port 40020 ssh2
+2026-12-02T02:16:20.940406+05:00 irshadali-OMEN sshd[4163]: Connection closed by authenticating user root 203.0.113.45 port 40020 [preauth]
+2026-12-02T02:16:27.317397+05:00 irshadali-OMEN sshd[4166]: Invalid user ftp from 203.0.113.45 port 40021
+2026-12-02T02:16:27.509238+05:00 irshadali-OMEN sshd[4166]: Failed password for invalid user ftp from 203.0.113.45 port 40021 ssh2
+2026-12-02T02:16:27.300816+05:00 irshadali-OMEN sshd[4166]: Connection closed by authenticating user ftp 203.0.113.45 port 40021 [preauth]
+2026-12-02T02:16:34.245273+05:00 irshadali-OMEN sshd[4169]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+2026-12-02T02:16:34.241195+05:00 irshadali-OMEN sshd[4169]: Failed password for root from 203.0.113.45 port 40022 ssh2
+2026-12-02T02:16:34.756741+05:00 irshadali-OMEN sshd[4169]: Connection closed by authenticating user root 203.0.113.45 port 40022 [preauth]
+2026-12-02T02:16:41.617265+05:00 irshadali-OMEN sshd[4172]: Invalid user guest from 203.0.113.45 port 40023
+2026-12-02T02:16:41.209724+05:00 irshadali-OMEN sshd[4172]: Failed password for invalid user guest from 203.0.113.45 port 40023 ssh2
+2026-12-02T02:16:41.673797+05:00 irshadali-OMEN sshd[4172]: Connection closed by authenticating user guest 203.0.113.45 port 40023 [preauth]
+2026-12-02T04:30:00.839623+05:00 irshadali-OMEN sshd[5000]: Invalid user admin from 198.51.100.7 port 52000
+2026-12-02T04:30:00.580320+05:00 irshadali-OMEN sshd[5000]: Connection closed by invalid user admin 198.51.100.7 port 52000 [preauth]
+2026-12-02T04:31:01.107292+05:00 irshadali-OMEN sshd[5001]: Invalid user deploy from 198.51.100.7 port 52001
+2026-12-02T04:31:01.576577+05:00 irshadali-OMEN sshd[5001]: Connection closed by invalid user deploy 198.51.100.7 port 52001 [preauth]
+2026-12-02T04:32:02.603059+05:00 irshadali-OMEN sshd[5002]: Invalid user jenkins from 198.51.100.7 port 52002
+2026-12-02T04:32:02.722993+05:00 irshadali-OMEN sshd[5002]: Connection closed by invalid user jenkins 198.51.100.7 port 52002 [preauth]
+2026-12-02T04:33:03.225618+05:00 irshadali-OMEN sshd[5003]: Invalid user test from 198.51.100.7 port 52003
+2026-12-02T04:33:03.645442+05:00 irshadali-OMEN sshd[5003]: Connection closed by invalid user test 198.51.100.7 port 52003 [preauth]
+2026-12-02T10:15:40.603519+05:00 irshadali-OMEN sudo[6120]: pam_unix(sudo:auth): authentication failure; logname=irshadali uid=1000 euid=0 tty=/dev/pts/1 ruser=irshadali rhost=  user=irshadali
+2026-12-02T10:15:52.964642+05:00 irshadali-OMEN sudo[6120]: irshadali : 1 incorrect password attempt ; TTY=pts/1 ; PWD=/home/irshadali ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-02T10:16:03.624357+05:00 irshadali-OMEN sudo[6131]: irshadali : TTY=pts/1 ; PWD=/home/irshadali ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-02T11:40:09.617998+05:00 irshadali-OMEN su[6300]: pam_unix(su:auth): authentication failure; logname=irshadali uid=1000 euid=0 tty=/dev/pts/2 ruser=irshadali rhost=  user=root
+2026-12-02T11:40:11.486999+05:00 irshadali-OMEN su[6300]: FAILED SU (to root) irshadali on pts/2

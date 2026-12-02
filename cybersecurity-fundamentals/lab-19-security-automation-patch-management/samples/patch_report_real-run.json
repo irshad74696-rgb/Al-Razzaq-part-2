@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-02T20:07:43",
+  "hostname": "vm",
+  "mode": "security-only",
+  "dry_run": false,
+  "snapshot": "/var/backups/patch-manager/snapshots/snapshot_20261202_200738",
+  "success": true,
+  "counts": {
+    "total": 16,
+    "security": 0,
+    "regular": 16
+  },
+  "planned": [],
+  "installed": [],
+  "still_pending_security": [],
+  "still_pending_total": 16,
+  "reboot_required": false,
+  "reboot_packages": [],
+  "log_file": "/var/log/patch-manager.log"
+}

@@ -1,0 +1,519 @@
+{
+  "timestamp": "2026-12-02T20:01:45",
+  "hostname": "vm",
+  "mode": "security-only",
+  "dry_run": true,
+  "snapshot": "/tmp/pm/snapshots/snapshot_20261202_195945",
+  "success": true,
+  "counts": {
+    "total": 87,
+    "security": 71,
+    "regular": 16
+  },
+  "planned": [
+    {
+      "name": "binutils-common",
+      "current_version": "2.42-4ubuntu2.10",
+      "new_version": "2.42-4ubuntu2.11",
+      "security": true
+    },
+    {
+      "name": "binutils-x86-64-linux-gnu",
+      "current_version": "2.42-4ubuntu2.10",
+      "new_version": "2.42-4ubuntu2.11",
+      "security": true
+    },
+    {
+      "name": "binutils",
+      "current_version": "2.42-4ubuntu2.10",
+      "new_version": "2.42-4ubuntu2.11",
+      "security": true
+    },
+    {
+      "name": "bsdutils",
+      "current_version": "1:2.39.3-9ubuntu6.6",
+      "new_version": "1:2.39.3-9ubuntu6.7",
+      "security": true
+    },
+    {
+      "name": "ca-certificates",
+      "current_version": "20260816ubuntu0.24.04.2",
+      "new_version": "20261130ubuntu0.24.04.1",
+      "security": true
+    },
+    {
+      "name": "git-man",
+      "current_version": "1:2.43.0-1ubuntu7.4",
+      "new_version": "1:2.43.0-1ubuntu7.5",
+      "security": true
+    },
+    {
+      "name": "git",
+      "current_version": "1:2.43.0-1ubuntu7.4",
+      "new_version": "1:2.43.0-1ubuntu7.5",
+      "security": true
+    },
+    {
+      "name": "jq",
+      "current_version": "1.7.1-3ubuntu0.24.04.2",
+      "new_version": "1.7.1-3ubuntu0.24.04.3",
+      "security": true
+    },
+    {
+      "name": "libasound2-data",
+      "current_version": "1.2.11-1ubuntu0.3",
+      "new_version": "1.2.11-1ubuntu0.5",
+      "security": true
+    },
+    {
+      "name": "libasound2t64",
+      "current_version": "1.2.11-1ubuntu0.3",
+      "new_version": "1.2.11-1ubuntu0.5",
+      "security": true
+    },
+    {
+      "name": "libbinutils",
+      "current_version": "2.42-4ubuntu2.10",
+      "new_version": "2.42-4ubuntu2.11",
+      "security": true
+    },
+    {
+      "name": "libblkid-dev",
+      "current_version": "2.39.3-9ubuntu6.6",
+      "new_version": "2.39.3-9ubuntu6.7",
+      "security": true
+    },
+    {
+      "name": "libblkid1",
+      "current_version": "2.39.3-9ubuntu6.6",
+      "new_version": "2.39.3-9ubuntu6.7",
+      "security": true
+    },
+    {
+      "name": "libboost-iostreams1.83.0",
+      "current_version": "1.83.0-2.1ubuntu3.2",
+      "new_version": "1.83.0-2.1ubuntu3.3",
+      "security": true
+    },
+    {
+      "name": "libboost-locale1.83.0",
+      "current_version": "1.83.0-2.1ubuntu3.2",
+      "new_version": "1.83.0-2.1ubuntu3.3",
+      "security": true
+    },
+    {
+      "name": "libboost-thread1.83.0",
+      "current_version": "1.83.0-2.1ubuntu3.2",
+      "new_version": "1.83.0-2.1ubuntu3.3",
+      "security": true
+    },
+    {
+      "name": "libctf-nobfd0",
+      "current_version": "2.42-4ubuntu2.10",
+      "new_version": "2.42-4ubuntu2.11",
+      "security": true
+    },
+    {
+      "name": "libctf0",
+      "current_version": "2.42-4ubuntu2.10",
+      "new_version": "2.42-4ubuntu2.11",
+      "security": true
+    },
+    {
+      "name": "libdebuginfod-common",
+      "current_version": "0.190-1.1ubuntu0.1",
+      "new_version": "0.190-1.1ubuntu0.2",
+      "security": true
+    },
+    {
+      "name": "libdebuginfod1t64",
+      "current_version": "0.190-1.1ubuntu0.1",
+      "new_version": "0.190-1.1ubuntu0.2",
+      "security": true
+    },
+    {
+      "name": "libdw1t64",
+      "current_version": "0.190-1.1ubuntu0.1",
+      "new_version": "0.190-1.1ubuntu0.2",
+      "security": true
+    },
+    {
+      "name": "libelf1t64",
+      "current_version": "0.190-1.1ubuntu0.1",
+      "new_version": "0.190-1.1ubuntu0.2",
+      "security": true
+    },
+    {
+      "name": "libeot0",
+      "current_version": "0.01-5build3",
+      "new_version": "0.01-5+deb13u1build0.24.04.1",
+      "security": true
+    },
+    {
+      "name": "libevent-core-2.1-7t64",
+      "current_version": "2.1.12-stable-9ubuntu2.2",
+      "new_version": "2.1.12-stable-9ubuntu2.3",
+      "security": true
+    },
+    {
+      "name": "libexpat1-dev",
+      "current_version": "2.6.1-2ubuntu0.6",
+      "new_version": "2.6.1-2ubuntu0.8",
+      "security": true
+    },
+    {
+      "name": "libexpat1",
+      "current_version": "2.6.1-2ubuntu0.6",
+      "new_version": "2.6.1-2ubuntu0.8",
+      "security": true
+    },
+    {
+      "name": "libfdisk1",
+      "current_version": "2.39.3-9ubuntu6.6",
+      "new_version": "2.39.3-9ubuntu6.7",
+      "security": true
+    },
+    {
+      "name": "libgpgme11t64",
+      "current_version": "1.18.0-4.1ubuntu4",
+      "new_version": "1.18.0-4.1ubuntu4.1",
+      "security": true
+    },
+    {
+      "name": "libgpgmepp6t64",
+      "current_version": "1.18.0-4.1ubuntu4",
+      "new_version": "1.18.0-4.1ubuntu4.1",
+      "security": true
+    },
+    {
+      "name": "libgprofng0",
+      "current_version": "2.42-4ubuntu2.10",
+      "new_version": "2.42-4ubuntu2.11",
+      "security": true
+    },
+    {
+      "name": "libgssapi-krb5-2",
+      "current_version": "1.20.1-6ubuntu2.10",
+      "new_version": "1.20.1-6ubuntu2.12",
+      "security": true
+    },
+    {
+      "name": "libheif-plugin-aomdec",
+      "current_version": "1.17.6-1ubuntu4.9",
+      "new_version": "1.17.6-1ubuntu4.10",
+      "security": true
+    },
+    {
+      "name": "libheif1",
+      "current_version": "1.17.6-1ubuntu4.9",
+      "new_version": "1.17.6-1ubuntu4.10",
+      "security": true
+    },
+    {
+      "name": "libicu74",
+      "current_version": "74.2-1ubuntu3.1",
+      "new_version": "74.2-1ubuntu3.2",
+      "security": true
+    },
+    {
+      "name": "libjq1",
+      "current_version": "1.7.1-3ubuntu0.24.04.2",
+      "new_version": "1.7.1-3ubuntu0.24.04.3",
+      "security": true
+    },
+    {
+      "name": "libk5crypto3",
+      "current_version": "1.20.1-6ubuntu2.10",
+      "new_version": "1.20.1-6ubuntu2.12",
+      "security": true
+    },
+    {
+      "name": "libkrb5-3",
+      "current_version": "1.20.1-6ubuntu2.10",
+      "new_version": "1.20.1-6ubuntu2.12",
+      "security": true
+    },
+    {
+      "name": "libkrb5support0",
+      "current_version": "1.20.1-6ubuntu2.10",
+      "new_version": "1.20.1-6ubuntu2.12",
+      "security": true
+    },
+    {
+      "name": "libmount-dev",
+      "current_version": "2.39.3-9ubuntu6.6",
+      "new_version": "2.39.3-9ubuntu6.7",
+      "security": true
+    },
+    {
+      "name": "libmount1",
+      "current_version": "2.39.3-9ubuntu6.6",
+      "new_version": "2.39.3-9ubuntu6.7",
+      "security": true
+    },
+    {
+      "name": "libnghttp2-14",
+      "current_version": "1.59.0-1ubuntu0.4",
+      "new_version": "1.59.0-1ubuntu0.5",
+      "security": true
+    },
+    {
+      "name": "libpython3.12-dev",
+      "current_version": "3.12.3-1ubuntu0.17",
+      "new_version": "3.12.3-1ubuntu0.18",
+      "security": true
+    },
+    {
+      "name": "libpython3.12-minimal",
+      "current_version": "3.12.3-1ubuntu0.17",
+      "new_version": "3.12.3-1ubuntu0.18",
+      "security": true
+    },
+    {
+      "name": "libpython3.12-stdlib",
+      "current_version": "3.12.3-1ubuntu0.17",
+      "new_version": "3.12.3-1ubuntu0.18",
+      "security": true
+    },
+    {
+      "name": "libpython3.12t64",
+      "current_version": "3.12.3-1ubuntu0.17",
+      "new_version": "3.12.3-1ubuntu0.18",
+      "security": true
+    },
+    {
+      "name": "libsasl2-2",
+      "current_version": "2.1.28+dfsg1-5ubuntu3.1",
+      "new_version": "2.1.28+dfsg1-5ubuntu3.2",
+      "security": true
+    },
+    {
+      "name": "libsasl2-modules-db",
+      "current_version": "2.1.28+dfsg1-5ubuntu3.1",
+      "new_version": "2.1.28+dfsg1-5ubuntu3.2",
+      "security": true
+    },
+    {
+      "name": "libsframe1",
+      "current_version": "2.42-4ubuntu2.10",
+      "new_version": "2.42-4ubuntu2.11",
+      "security": true
+    },
+    {
+      "name": "libslang2",
+      "current_version": "2.3.3-3build2",
+      "new_version": "2.3.3-3ubuntu0.1",
+      "security": true
+    },
+    {
+      "name": "libsmartcols1",
+      "current_version": "2.39.3-9ubuntu6.6",
+      "new_version": "2.39.3-9ubuntu6.7",
+      "security": true
+    },
+    {
+      "name": "libsndfile1",
+      "current_version": "1.2.2-1ubuntu5.24.04.1",
+      "new_version": "1.2.2-1ubuntu5.24.04.2",
+      "security": true
+    },
+    {
+      "name": "libspeex1",
+      "current_version": "1.2.1-2ubuntu2.24.04.1",
+      "new_version": "1.2.1-2ubuntu2.24.04.2",
+      "security": true
+    },
+    {
+      "name": "libssh-4",
+      "current_version": "0.10.6-2ubuntu0.5",
+      "new_version": "0.10.6-2ubuntu0.6",
+      "security": true
+    },
+    {
+      "name": "libssh-gcrypt-4",
+      "current_version": "0.10.6-2ubuntu0.5",
+      "new_version": "0.10.6-2ubuntu0.6",
+      "security": true
+    },
+    {
+      "name": "libtiff6",
+      "current_version": "4.5.1+git230720-4ubuntu2.5",
+      "new_version": "4.5.1+git230720-4ubuntu2.6",
+      "security": true
+    },
+    {
+      "name": "libuuid1",
+      "current_version": "2.39.3-9ubuntu6.6",
+      "new_version": "2.39.3-9ubuntu6.7",
+      "security": true
+    },
+    {
+      "name": "libxi6",
+      "current_version": "2:1.8.1-1build1",
+      "new_version": "2:1.8.1-1ubuntu0.1",
+      "security": true
+    },
+    {
+      "name": "libxrender-dev",
+      "current_version": "1:0.9.10-1.1build1",
+      "new_version": "1:0.9.10-1.1ubuntu0.1",
+      "security": true
+    },
+    {
+      "name": "libxrender1",
+      "current_version": "1:0.9.10-1.1build1",
+      "new_version": "1:0.9.10-1.1ubuntu0.1",
+      "security": true
+    },
+    {
+      "name": "linux-libc-dev",
+      "current_version": "6.8.0-149.149",
+      "new_version": "6.8.0-151.151",
+      "security": true
+    },
+    {
+      "name": "mount",
+      "current_version": "2.39.3-9ubuntu6.6",
+      "new_version": "2.39.3-9ubuntu6.7",
+      "security": true
+    },
+    {
+      "name": "python3-jwt",
+      "current_version": "2.7.0-1ubuntu0.5",
+      "new_version": "2.7.0-1ubuntu0.6",
+      "security": true
+    },
+    {
+      "name": "python3-oauthlib",
+      "current_version": "3.2.2-1",
+      "new_version": "3.2.2-1ubuntu0.1",
+      "security": true
+    },
+    {
+      "name": "python3.12-dev",
+      "current_version": "3.12.3-1ubuntu0.17",
+      "new_version": "3.12.3-1ubuntu0.18",
+      "security": true
+    },
+    {
+      "name": "python3.12-minimal",
+      "current_version": "3.12.3-1ubuntu0.17",
+      "new_version": "3.12.3-1ubuntu0.18",
+      "security": true
+    },
+    {
+      "name": "python3.12-venv",
+      "current_version": "3.12.3-1ubuntu0.17",
+      "new_version": "3.12.3-1ubuntu0.18",
+      "security": true
+    },
+    {
+      "name": "python3.12",
+      "current_version": "3.12.3-1ubuntu0.17",
+      "new_version": "3.12.3-1ubuntu0.18",
+      "security": true
+    },
+    {
+      "name": "tzdata",
+      "current_version": "2026e-0ubuntu0.24.04.1",
+      "new_version": "2026f-0ubuntu0.24.04.1",
+      "security": true
+    },
+    {
+      "name": "util-linux",
+      "current_version": "2.39.3-9ubuntu6.6",
+      "new_version": "2.39.3-9ubuntu6.7",
+      "security": true
+    },
+    {
+      "name": "uuid-dev",
+      "current_version": "2.39.3-9ubuntu6.6",
+      "new_version": "2.39.3-9ubuntu6.7",
+      "security": true
+    },
+    {
+      "name": "zip",
+      "current_version": "3.0-13ubuntu0.2",
+      "new_version": "3.0-13ubuntu0.3",
+      "security": true
+    }
+  ],
+  "installed": [],
+  "still_pending_security": [
+    "binutils-common",
+    "binutils-x86-64-linux-gnu",
+    "binutils",
+    "bsdutils",
+    "ca-certificates",
+    "git-man",
+    "git",
+    "jq",
+    "libasound2-data",
+    "libasound2t64",
+    "libbinutils",
+    "libblkid-dev",
+    "libblkid1",
+    "libboost-iostreams1.83.0",
+    "libboost-locale1.83.0",
+    "libboost-thread1.83.0",
+    "libctf-nobfd0",
+    "libctf0",
+    "libdebuginfod-common",
+    "libdebuginfod1t64",
+    "libdw1t64",
+    "libelf1t64",
+    "libeot0",
+    "libevent-core-2.1-7t64",
+    "libexpat1-dev",
+    "libexpat1",
+    "libfdisk1",
+    "libgpgme11t64",
+    "libgpgmepp6t64",
+    "libgprofng0",
+    "libgssapi-krb5-2",
+    "libheif-plugin-aomdec",
+    "libheif1",
+    "libicu74",
+    "libjq1",
+    "libk5crypto3",
+    "libkrb5-3",
+    "libkrb5support0",
+    "libmount-dev",
+    "libmount1",
+    "libnghttp2-14",
+    "libpython3.12-dev",
+    "libpython3.12-minimal",
+    "libpython3.12-stdlib",
+    "libpython3.12t64",
+    "libsasl2-2",
+    "libsasl2-modules-db",
+    "libsframe1",
+    "libslang2",
+    "libsmartcols1",
+    "libsndfile1",
+    "libspeex1",
+    "libssh-4",
+    "libssh-gcrypt-4",
+    "libtiff6",
+    "libuuid1",
+    "libxi6",
+    "libxrender-dev",
+    "libxrender1",
+    "linux-libc-dev",
+    "mount",
+    "python3-jwt",
+    "python3-oauthlib",
+    "python3.12-dev",
+    "python3.12-minimal",
+    "python3.12-venv",
+    "python3.12",
+    "tzdata",
+    "util-linux",
+    "uuid-dev",
+    "zip"
+  ],
+  "still_pending_total": 87,
+  "reboot_required": false,
+  "reboot_packages": [],
+  "log_file": "/tmp/pm.log"
+}

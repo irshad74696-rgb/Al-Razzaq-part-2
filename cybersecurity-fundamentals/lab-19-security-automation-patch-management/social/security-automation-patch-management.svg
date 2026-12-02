@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627" role="img" aria-labelledby="t d">
+  <title id="t">Security Automation and Patch Management: Bash, Python, PowerShell and cron</title>
+  <desc id="d">A patch cycle that is safe to leave running: Bash scripts installed 71 security fixes and confirmed none were left, a Python monitor and snapshot-first patch manager wrote JSON reports, and a PowerShell Windows Update simulation and a cron schedule complete it. The lesson: security-only patching makes a system secure, not current.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#121b30"/>
+    </linearGradient>
+    <pattern id="grid" x="8" y="8" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1a2742" stroke-width="1"/>
+    </pattern>
+    <style>
+      .h    { font: 700 42px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #f1f5f9; }
+      .sub  { font: 400 20px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .tag  { font: 700 13px 'DejaVu Sans Mono', Consolas, monospace; letter-spacing: 2px; }
+      .ct   { font: 700 24px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .p    { font: 400 15px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #cbd5e1; }
+      .big  { font: 700 34px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; }
+      .cap  { font: 400 14px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .mono { font: 400 13px 'DejaVu Sans Mono', Consolas, monospace; fill: #e2e8f0; }
+      .les  { font: 700 19px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #fde68a; }
+      .lp   { font: 400 16px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #e2e8f0; }
+      .foot { font: 400 15px 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; fill: #64748b; }
+    </style>
+  </defs>
+
+  <!-- full-bleed background: no edge bands -->
+  <rect x="0" y="0" width="1200" height="627" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="627" fill="url(#grid)" opacity="0.6"/>
+
+  <text x="60" y="78" class="h">Patching on autopilot, safely</text>
+  <text x="60" y="114" class="sub">Bash, Python, PowerShell and cron: a patch cycle I can leave running at 3 AM</text>
+
+  <!-- card 1: bash -->
+  <g transform="translate(60,146)">
+    <rect width="345" height="268" rx="14" fill="#0f1a2e" stroke="#22406b" stroke-width="1.5"/>
+    <rect width="345" height="5" rx="2" fill="#38bdf8"/>
+    <text x="24" y="40" class="tag" fill="#38bdf8">01 · BASH</text>
+    <text x="24" y="74" class="ct">Update scripts</text>
+    <text x="24" y="104" class="p">Security-only and full upgrades,</text>
+    <text x="24" y="125" class="p">logged, locked, never interactive</text>
+    <text x="24" y="182" class="big" fill="#38bdf8">71 &#8594; 0</text>
+    <text x="24" y="206" class="cap">security fixes pending, before</text>
+    <text x="24" y="226" class="cap">and after one unattended run</text>
+    <text x="24" y="252" class="mono">none left pending · verified</text>
+  </g>
+
+  <!-- card 2: python -->
+  <g transform="translate(427,146)">
+    <rect width="345" height="268" rx="14" fill="#0f1a2e" stroke="#4a2d6b" stroke-width="1.5"/>
+    <rect width="345" height="5" rx="2" fill="#c084fc"/>
+    <text x="24" y="40" class="tag" fill="#c084fc">02 · PYTHON</text>
+    <text x="24" y="74" class="ct">Monitor + patch cycle</text>
+    <text x="24" y="104" class="p">Snapshot first, verify after,</text>
+    <text x="24" y="125" class="p">JSON report, rollback plan</text>
+    <text x="24" y="182" class="big" fill="#c084fc">30</text>
+    <text x="24" y="206" class="cap">failed logins in a staged attack,</text>
+    <text x="24" y="226" class="cap">each one counted exactly once</text>
+    <text x="24" y="252" class="mono">[CRITICAL] 24 from one IP</text>
+  </g>
+
+  <!-- card 3: powershell + cron -->
+  <g transform="translate(794,146)">
+    <rect width="346" height="268" rx="14" fill="#0f1a2e" stroke="#1f5a4a" stroke-width="1.5"/>
+    <rect width="346" height="5" rx="2" fill="#34d399"/>
+    <text x="24" y="40" class="tag" fill="#34d399">03 · POWERSHELL + CRON</text>
+    <text x="24" y="74" class="ct">Windows sim + cron</text>
+    <text x="24" y="104" class="p">Critical updates first, failed</text>
+    <text x="24" y="125" class="p">ones queued, restart if needed</text>
+    <text x="24" y="182" class="big" fill="#34d399">03:00</text>
+    <text x="24" y="206" class="cap">daily security fixes; full upgrade</text>
+    <text x="24" y="226" class="cap">weekly; monitor every 6 hours</text>
+    <text x="24" y="252" class="mono">0 3 * * * security-update.sh</text>
+  </g>
+
+  <!-- lesson strip -->
+  <g transform="translate(60,436)">
+    <rect width="1080" height="112" rx="14" fill="#1c1a12" stroke="#5c4a1a" stroke-width="1.5"/>
+    <text x="28" y="40" class="les">Secure is not the same as current.</text>
+    <text x="28" y="70" class="lp">After all 71 security fixes were in, 16 newer versions (OpenSSL and systemd among them)</text>
+    <text x="28" y="96" class="lp">were still waiting as ordinary bug-fix updates. A weekly full upgrade catches those.</text>
+  </g>
+
+  <text x="60" y="592" class="foot">Irshad Ali · Bash, Python, PowerShell 7, cron, apt · 26 tests passing</text>
+  <text x="1140" y="592" class="foot" text-anchor="end">github.com/irshad74696-rgb</text>
+</svg>
