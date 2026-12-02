@@ -1,6 +1,6 @@
 # Cybersecurity Fundamentals
 
-Core hands-on skills for security work: driving a shell on Linux and Windows-style tooling, automating routine jobs with Python and Bash, hardening and monitoring a Linux host, detecting changes to the files that matter, protecting files with hashing and encryption, responding to an incident from detection to report, automating forensic collection and analysis on Linux and Windows evidence, and detecting threats in logs with statistics and machine learning. Each folder holds its own README with what I did, the commands, what broke and how I fixed it, plus the scripts I wrote.
+Core hands-on skills for security work: driving a shell on Linux and Windows-style tooling, automating routine jobs with Python and Bash, hardening and monitoring a Linux host, detecting changes to the files that matter, protecting files with hashing and encryption, responding to an incident from detection to report, automating forensic collection and analysis on Linux and Windows evidence, detecting threats in logs with statistics and machine learning, and keeping systems patched automatically. Each folder holds its own README with what I did, the commands, what broke and how I fixed it, plus the scripts I wrote.
 
 | Folder | What it covers | Scripts |
 | --- | --- | --- |
@@ -15,5 +15,6 @@ Core hands-on skills for security work: driving a shell on Linux and Windows-sty
 | [`lab-16-linux-forensics-automation/`](lab-16-linux-forensics-automation/README.md) | Evidence collection with a hashed manifest, Python analysis of auth logs, processes and sockets, live detection of unauthorised activity, generated text and HTML forensic reports | 4 Bash scripts + 2 Python tools + shared library + 73 tests |
 | [`lab-17-windows-forensics-automation/`](lab-17-windows-forensics-automation/README.md) | Windows event logs and registry hives parsed on Linux, PowerShell 7 summary with timeline and report, anomaly detection and an IOC report with MITRE ATT&CK mapping | 3 Python tools + PowerShell script + runner + sample builders + 34 tests |
 | [`lab-18-ai-threat-detection/`](lab-18-ai-threat-detection/README.md) | Finding threats in a security log three ways: statistical outliers, a real-time alerting monitor, and Isolation Forest / Random Forest models tested on an unseen log | Log generator + 5 Python scripts + alert config + runner + 22 tests |
+| [`lab-19-security-automation-patch-management/`](lab-19-security-automation-patch-management/README.md) | Automated apt updates and security-only patching with logging and locking, a failed-login / disk / updates monitor with JSON reports, a snapshot-first patch cycle with rollback plan, a Windows Update simulation, and a cron schedule | 3 Bash scripts + 2 Python tools + shared module + PowerShell script + crontab + runner + 29 tests |
 
 Write-ups for each day are in the [Lab Log](../LAB-LOG.md).
