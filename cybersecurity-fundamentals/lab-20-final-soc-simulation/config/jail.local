@@ -1,0 +1,24 @@
+# /etc/fail2ban/jail.local - fail2ban is the first, fastest layer: it bans an
+# SSH guesser after 3 failures in 10 minutes, on the SSH port only. The SOC
+# response engine is the second layer: it blocks all ports, for every alert
+# type, and starts the playbook.
+#
+# Changes from the lab text, and why:
+#  * logpath = the SOC's own auth.log, with backend = auto. Ubuntu's
+#    fail2ban package sets "backend = systemd" in jail.d/defaults-debian.conf,
+#    which ignores logpath entirely; and Ubuntu 24.04+ desktops may not have
+#    /var/log/auth.log at all. The SOC copy always exists (50-soc.conf).
+#  * ignoreip so you can never ban yourself from localhost. Add your admin IP.
+#  * port: "ssh" means 22. If sshd listens elsewhere (mine is on 2222), say so.
+[DEFAULT]
+ignoreip = 127.0.0.1/8 ::1
+banaction = iptables-multiport
+
+[sshd]
+enabled  = true
+port     = ssh
+backend  = auto
+logpath  = /opt/soc/logs/auth.log
+maxretry = 3
+findtime = 600
+bantime  = 3600

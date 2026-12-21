@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-21T18:47:40+00:00",
+  "settings": {
+    "brute_force_threshold": 5,
+    "window_seconds": 300
+  },
+  "sources": [
+    {
+      "source": "auth",
+      "path": "/opt/soc/logs/auth.log",
+      "exists": true,
+      "lines": 36,
+      "ssh_lines": 33,
+      "unparsed": 0
+    },
+    {
+      "source": "suricata",
+      "path": "/opt/soc/logs/suricata-eve.json",
+      "exists": true,
+      "lines": 11,
+      "alert_events": 3,
+      "bad_json": 0
+    }
+  ],
+  "total_alerts": 4,
+  "by_severity": {
+    "critical": 2,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+  },
+  "by_type": {
+    "brute_force": 2,
+    "port_scan": 1,
+    "web_attack": 1
+  },
+  "top_source_ips": [
+    [
+      "203.0.113.50",
+      2
+    ],
+    [
+      "198.51.100.23",
+      2
+    ]
+  ],
+  "escalations": [
+    "ALR-39b36f6513e8"
+  ],
+  "alerts": [
+    {
+      "alert_id": "ALR-39b36f6513e8",
+      "alert_type": "brute_force",
+      "severity": "critical",
+      "source": "auth.log",
+      "source_ip": "203.0.113.50",
+      "description": "6 failed SSH logins from 203.0.113.50 (6 within 5 min)",
+      "count": 6,
+      "peak_in_window": 6,
+      "first_seen": "2026-12-21T18:47:15.043214",
+      "last_seen": "2026-12-21T18:47:35.138132",
+      "targeted_users": [
+        "admin",
+        "invalid_user",
+        "oracle",
+        "root",
+        "test",
+        "ubuntu"
+      ],
+      "mitre": "T1110",
+      "playbook": "brute_force",
+      "escalate": true,
+      "escalation_reasons": [
+        "successful login from the attacking IP: socdemo",
+        "privileged account targeted: admin, root"
+      ],
+      "corroborated_by": [
+        "suricata:brute_force"
+      ]
+    },
+    {
+      "alert_id": "ALR-0803ecebe392",
+      "alert_type": "web_attack",
+      "severity": "critical",
+      "source": "suricata",
+      "source_ip": "198.51.100.23",
+      "description": "SOC web shell command parameter in URI (cmd=) (1 event(s) from 198.51.100.23)",
+      "signature": "SOC web shell command parameter in URI (cmd=)",
+      "signature_id": 1000002,
+      "category": "Web Application Attack",
+      "suricata_severity": 1,
+      "count": 1,
+      "first_seen": "2026-12-21T18:47:37.866079+0000",
+      "last_seen": "2026-12-21T18:47:37.866079+0000",
+      "dest_ips": [
+        "192.168.77.1"
+      ],
+      "dest_ports": [
+        8080
+      ],
+      "mitre": "T1190",
+      "playbook": "web_attack",
+      "escalate": false,
+      "escalation_reasons": [],
+      "sample_uris": [
+        "/uploads/shell.php?cmd=id"
+      ],
+      "corroborated_by": [
+        "suricata:port_scan"
+      ]
+    },
+    {
+      "alert_id": "ALR-32cd3f0f2a34",
+      "alert_type": "brute_force",
+      "severity": "high",
+      "source": "suricata",
+      "source_ip": "203.0.113.50",
+      "description": "SOC SSH brute force - 5+ new connections in 60s (1 event(s) from 203.0.113.50)",
+      "signature": "SOC SSH brute force - 5+ new connections in 60s",
+      "signature_id": 1000001,
+      "category": "Attempted Administrator Privilege Gain",
+      "suricata_severity": 1,
+      "count": 1,
+      "first_seen": "2026-12-21T18:47:29.485608+0000",
+      "last_seen": "2026-12-21T18:47:29.485608+0000",
+      "dest_ips": [
+        "192.168.77.1"
+      ],
+      "dest_ports": [
+        22
+      ],
+      "mitre": "T1110",
+      "playbook": "brute_force",
+      "escalate": false,
+      "escalation_reasons": [],
+      "corroborated_by": [
+        "auth.log:brute_force"
+      ]
+    },
+    {
+      "alert_id": "ALR-9b252ab03227",
+      "alert_type": "port_scan",
+      "severity": "medium",
+      "source": "suricata",
+      "source_ip": "198.51.100.23",
+      "description": "SOC port scan - 10+ SYNs in 10s (1 event(s) from 198.51.100.23)",
+      "signature": "SOC port scan - 10+ SYNs in 10s",
+      "signature_id": 1000003,
+      "category": "Attempted Information Leak",
+      "suricata_severity": 2,
+      "count": 1,
+      "first_seen": "2026-12-21T18:47:37.794931+0000",
+      "last_seen": "2026-12-21T18:47:37.794931+0000",
+      "dest_ips": [
+        "192.168.77.1"
+      ],
+      "dest_ports": [
+        25
+      ],
+      "mitre": "T1046",
+      "playbook": "port_scan",
+      "escalate": false,
+      "escalation_reasons": [],
+      "corroborated_by": [
+        "suricata:web_attack"
+      ]
+    }
+  ]
+}

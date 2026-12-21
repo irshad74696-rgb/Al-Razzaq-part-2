@@ -1,0 +1,5 @@
+2026-12-21T18:47:41+00:00 BLOCK_BLOCKED        type=brute_force severity=critical ip=203.0.113.50 alert=ALR-39b36f6513e8
+2026-12-21T18:47:41+00:00 ESCALATED            type=brute_force severity=critical ip=203.0.113.50 alert=ALR-39b36f6513e8 successful login from the attacking IP: socdemo; privileged account targeted: admin, root
+2026-12-21T18:47:41+00:00 BLOCK_BLOCKED        type=web_attack severity=critical ip=198.51.100.23 alert=ALR-0803ecebe392
+2026-12-21T18:47:41+00:00 BLOCK_ALREADY_BLOCKED type=brute_force severity=high ip=203.0.113.50 alert=ALR-32cd3f0f2a34
+2026-12-21T18:47:41+00:00 BLOCK_ALREADY_BLOCKED type=port_scan severity=medium ip=198.51.100.23 alert=ALR-9b252ab03227

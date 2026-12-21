@@ -1,0 +1,46 @@
+2026-12-21T18:47:12.822854+00:00 vm useradd[3925]: new group: name=socdemo, GID=30033
+2026-12-21T18:47:12.822946+00:00 vm useradd[3925]: new user: name=socdemo, UID=30033, GID=30033, home=/home/socdemo, shell=/bin/bash, from=none
+2026-12-21T18:47:12.849498+00:00 vm chpasswd[3934]: pam_unix(chpasswd:chauthtok): password changed for socdemo
+2026-12-21T18:47:13.003229+00:00 vm sshd[3941]: Invalid user invalid_user from 203.0.113.50 port 38036
+2026-12-21T18:47:13.005122+00:00 vm sshd[3941]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-21T18:47:13.005154+00:00 vm sshd[3941]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.50 
+2026-12-21T18:47:15.043214+00:00 vm sshd[3941]: Failed password for invalid user invalid_user from 203.0.113.50 port 38036 ssh2
+2026-12-21T18:47:15.594180+00:00 vm sshd[3941]: Connection closed by invalid user invalid_user 203.0.113.50 port 38036 [preauth]
+2026-12-21T18:47:16.718992+00:00 vm sshd[3946]: Invalid user admin from 203.0.113.50 port 57782
+2026-12-21T18:47:16.720488+00:00 vm sshd[3946]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-21T18:47:16.720516+00:00 vm sshd[3946]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.50 
+2026-12-21T18:47:18.838604+00:00 vm sshd[3946]: Failed password for invalid user admin from 203.0.113.50 port 57782 ssh2
+2026-12-21T18:47:19.045157+00:00 vm sshd[3946]: Connection closed by invalid user admin 203.0.113.50 port 57782 [preauth]
+2026-12-21T18:47:20.172492+00:00 vm sshd[3951]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.50  user=root
+2026-12-21T18:47:22.504765+00:00 vm sshd[3951]: Failed password for root from 203.0.113.50 port 57794 ssh2
+2026-12-21T18:47:24.213394+00:00 vm sshd[3951]: Connection closed by authenticating user root 203.0.113.50 port 57794 [preauth]
+2026-12-21T18:47:25.347941+00:00 vm sshd[3956]: Invalid user test from 203.0.113.50 port 57804
+2026-12-21T18:47:25.349892+00:00 vm sshd[3956]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-21T18:47:25.349931+00:00 vm sshd[3956]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.50 
+2026-12-21T18:47:27.366511+00:00 vm sshd[3956]: Failed password for invalid user test from 203.0.113.50 port 57804 ssh2
+2026-12-21T18:47:28.475146+00:00 vm sshd[3956]: Connection closed by invalid user test 203.0.113.50 port 57804 [preauth]
+2026-12-21T18:47:29.602952+00:00 vm sshd[3961]: Invalid user oracle from 203.0.113.50 port 59578
+2026-12-21T18:47:29.604589+00:00 vm sshd[3961]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-21T18:47:29.604616+00:00 vm sshd[3961]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.50 
+2026-12-21T18:47:31.506166+00:00 vm sshd[3961]: Failed password for invalid user oracle from 203.0.113.50 port 59578 ssh2
+2026-12-21T18:47:31.690075+00:00 vm sshd[3961]: Connection closed by invalid user oracle 203.0.113.50 port 59578 [preauth]
+2026-12-21T18:47:32.824589+00:00 vm sshd[3966]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.50  user=ubuntu
+2026-12-21T18:47:35.138132+00:00 vm sshd[3966]: Failed password for ubuntu from 203.0.113.50 port 59582 ssh2
+2026-12-21T18:47:36.472574+00:00 vm sshd[3966]: Connection closed by authenticating user ubuntu 203.0.113.50 port 59582 [preauth]
+2026-12-21T18:47:37.627263+00:00 vm sshd[3971]: Accepted password for socdemo from 203.0.113.50 port 37366 ssh2
+2026-12-21T18:47:37.628203+00:00 vm sshd[3971]: pam_unix(sshd:session): session opened for user socdemo(uid=30033) by socdemo(uid=0)
+2026-12-21T18:47:37.639387+00:00 vm sshd[3971]: pam_limits(sshd:session): Could not set limit for 'nofile' to soft=1024, hard=65536: Operation not permitted; uid=0,euid=0
+2026-12-21T18:47:37.639402+00:00 vm sshd[3971]: pam_limits(sshd:session): Could not set limit for 'memlock' to soft=-1, hard=-1: Operation not permitted; uid=0,euid=0
+2026-12-21T18:47:37.686794+00:00 vm sshd[3982]: Received disconnect from 203.0.113.50 port 37366:11: disconnected by user
+2026-12-21T18:47:37.686953+00:00 vm sshd[3982]: Disconnected from user socdemo 203.0.113.50 port 37366
+2026-12-21T18:47:37.687328+00:00 vm sshd[3971]: pam_unix(sshd:session): session closed for user socdemo
+2026-12-21T18:47:49.594722+00:00 vm sshd[4104]: Invalid user invalid_user from 192.0.2.77 port 38380
+2026-12-21T18:47:49.596124+00:00 vm sshd[4104]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-21T18:47:49.596150+00:00 vm sshd[4104]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.77 
+2026-12-21T18:47:51.578689+00:00 vm sshd[4104]: Failed password for invalid user invalid_user from 192.0.2.77 port 38380 ssh2
+2026-12-21T18:47:52.185641+00:00 vm sshd[4104]: Connection closed by invalid user invalid_user 192.0.2.77 port 38380 [preauth]
+2026-12-21T18:47:53.314749+00:00 vm sshd[4109]: Invalid user admin from 192.0.2.77 port 38382
+2026-12-21T18:47:53.316096+00:00 vm sshd[4109]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-21T18:47:53.316122+00:00 vm sshd[4109]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.77 
+2026-12-21T18:47:55.178515+00:00 vm sshd[4109]: Failed password for invalid user admin from 192.0.2.77 port 38382 ssh2
+2026-12-21T18:48:02.762505+00:00 vm sshd[4109]: Connection closed by invalid user admin 192.0.2.77 port 38382 [preauth]
