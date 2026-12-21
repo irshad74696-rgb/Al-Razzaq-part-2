@@ -1,0 +1,68 @@
+{
+  "execution_id": "EXE-34cc35f4",
+  "incident_id": "INC-brute_force-203.0.113.50",
+  "incident_type": "brute_force",
+  "status": "completed",
+  "outcome": "contained",
+  "started_at": "2026-12-21T18:47:40+00:00",
+  "completed_at": "2026-12-21T18:48:02+00:00",
+  "duration_s": 21.21,
+  "steps_logged": 7,
+  "steps_completed": 7,
+  "steps_failed": [],
+  "steps_in_playbook": 15,
+  "time_to_contain_s": 0.082,
+  "immediate_phase_deadline_min": 15,
+  "contained_within_deadline": true,
+  "timeline": [
+    {
+      "at": "2026-12-21T18:47:40+00:00",
+      "step": "Verify alert authenticity",
+      "status": "completed",
+      "elapsed_s": 0.0,
+      "note": "auth.log: 6 failed SSH logins from 203.0.113.50 (6 within 5 min)"
+    },
+    {
+      "at": "2026-12-21T18:47:40+00:00",
+      "step": "Identify source IP address",
+      "status": "completed",
+      "elapsed_s": 0.0,
+      "note": "203.0.113.50"
+    },
+    {
+      "at": "2026-12-21T18:47:41+00:00",
+      "step": "Block IP",
+      "status": "completed",
+      "elapsed_s": 0.082,
+      "note": "blocked"
+    },
+    {
+      "at": "2026-12-21T18:47:41+00:00",
+      "step": "Check for successful logins from same IP",
+      "status": "completed",
+      "elapsed_s": 0.082,
+      "note": "successful login from the attacking IP: socdemo"
+    },
+    {
+      "at": "2026-12-21T18:47:41+00:00",
+      "step": "Corroborating alert",
+      "status": "completed",
+      "elapsed_s": 0.165,
+      "note": "suricata: SOC SSH brute force - 5+ new connections in 60s (1 event(s) from 203.0.113.50)"
+    },
+    {
+      "at": "2026-12-21T18:48:02+00:00",
+      "step": "List every account the IP tried",
+      "status": "completed",
+      "elapsed_s": 21.137,
+      "note": "invalid_user admin root test oracle ubuntu, then socdemo (success)"
+    },
+    {
+      "at": "2026-12-21T18:48:02+00:00",
+      "step": "Reset passwords for targeted accounts that exist",
+      "status": "completed",
+      "elapsed_s": 21.171,
+      "note": "socdemo locked and removed"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+2026-12-21 18:47:40 BLOCKED ip=203.0.113.50 reason="brute_force" tool=iptables chain=SOC_BLOCK
+2026-12-21 18:47:41 BLOCKED ip=198.51.100.23 reason="web_attack" tool=iptables chain=SOC_BLOCK
+2026-12-21 18:47:41 ALREADY_BLOCKED ip=203.0.113.50 reason="brute_force"
+2026-12-21 18:47:41 ALREADY_BLOCKED ip=198.51.100.23 reason="port_scan"

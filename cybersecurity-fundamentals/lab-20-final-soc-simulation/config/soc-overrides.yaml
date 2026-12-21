@@ -1,0 +1,50 @@
+%YAML 1.1
+---
+# Lab 20 overrides for the stock /etc/suricata/suricata.yaml.
+#
+# The lab text replaced suricata.yaml with a 20-line file. Suricata 7 refuses
+# that file (no "%YAML 1.1" header) and, even with the header, it throws away
+# hundreds of defaults. Instead, keep the stock file and add ONE line to the
+# end of it:
+#
+#   include: /etc/suricata/soc-overrides.yaml
+#
+# Keys set here replace the stock values; everything else stays as shipped.
+# setup_soc.sh does this for you and runs "suricata -T" to check it.
+
+# HOME_NET: the stock file already sets the same private ranges the lab asks
+# for ([192.168.0.0/16,10.0.0.0/8,172.16.0.0/12]), so "vars" is NOT repeated
+# here. Redefining "vars" in an include replaces the whole block and drops the
+# port groups (SSH_PORTS, HTTP_PORTS, ...) that the ET rules need. To change
+# HOME_NET, edit it in suricata.yaml itself.
+
+default-log-dir: /opt/soc/logs/
+
+outputs:
+  - fast:
+      enabled: yes
+      filename: suricata-fast.log
+  - eve-log:
+      enabled: yes
+      filetype: regular
+      filename: suricata-eve.json
+      types:
+        - alert:
+            tagged-packets: no
+        - http:
+            extended: yes
+        - dns
+        - ssh
+        - flow
+
+# setup_soc.sh replaces eth0 with the real interface (Al Nafi's VMs and most
+# clouds use ens5 / ens33 / enp0s3, not eth0: check with "ip -br link").
+af-packet:
+  - interface: eth0
+    cluster-id: 99
+    cluster-type: cluster_flow
+    defrag: yes
+
+rule-files:
+  - suricata.rules
+  - /etc/suricata/rules/custom.rules
