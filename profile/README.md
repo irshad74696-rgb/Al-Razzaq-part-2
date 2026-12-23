@@ -1,8 +1,8 @@
 # Hi, I'm Irshad Ali 👋
 
-**Aspiring SOC Analyst | Blue Team | Linux Security | Digital Forensics | Python & Bash Automation**
+**Intern @ Al Nafi Cloud | Aspiring SOC Analyst | Blue Team | Linux Security | Digital Forensics | Python & Bash Automation**
 
-I'm based in Pakistan and building toward an entry-level security operations role. I learn by doing: every lab I finish goes into a public repo with the scripts I wrote, what broke, how I fixed it, and how I tested it.
+I'm based in Pakistan and currently an intern at Al Nafi Cloud, in its two-phase hands-on lab internship, building toward an entry-level security operations role. I learn by doing: every lab I finish goes into a public repo with the scripts I wrote, what broke, how I fixed it, and how I tested it.
 
 - 🔍 **Working on now:** forensics and incident response automation on Linux and Windows evidence
 - 🛡️ **Focus areas:** incident response, log analysis, Linux hardening, file integrity monitoring, digital forensics
